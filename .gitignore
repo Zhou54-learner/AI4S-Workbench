@@ -1,0 +1,56 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Python / notebook environments
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.python-version
+
+# Local IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Downloaded datasets, large outputs, checkpoints and generated models
+**/data/
+**/datasets/
+**/checkpoints/
+**/weights/
+**/runs/
+*.ckpt
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.pb
+
+# Local temporary files
+*.log
+*.tmp
+*.swp
+
+# Intentionally NOT ignoring experiments/*/results/:
+# lightweight, reviewed figures and summaries may be versioned.
+# Never rely on .gitignore to protect confidential information.
