@@ -1,3 +1,4 @@
+import argparse
 import csv
 from pathlib import Path
 
@@ -5,6 +6,11 @@ import keras
 import matplotlib.pyplot as plt
 import numpy as np
 from keras import layers
+
+parser = argparse.ArgumentParser(description="Train the MNIST MLP.")
+parser.add_argument("--linear", action="store_true", help="Train model B without hidden ReLU.")
+args = parser.parse_args()
+suffix = "_linear" if args.linear else ""
 
 seed = 42
 keras.utils.set_random_seed(seed)
@@ -25,13 +31,30 @@ y_val = y_full[val_indices]
 # 测试集原样保留，不传给模型。
 print(f"训练集：{len(x_train):,}，验证集：{len(x_val):,}，测试集：{len(x_test):,}（仅保留）")
 
-model = keras.Sequential([
-    keras.Input(shape=(28, 28)),
-    layers.Flatten(),
-    layers.Dense(128, activation="relu"),
-    layers.Dense(64, activation="relu"),
-    layers.Dense(10, activation="softmax"),
-])
+experiment_dir = Path(__file__).resolve().parent
+results_dir = experiment_dir / "results"
+
+if args.linear:
+    model = keras.Sequential([
+        keras.Input(shape=(28, 28)),
+        layers.Flatten(),
+        layers.Dense(128, activation="linear"),
+        layers.Dense(64, activation="linear"),
+        layers.Dense(10, activation="softmax"),
+    ])
+
+    # 读取模型 A 的真实训练历史，不重新训练 A。
+    with (results_dir / "training_history.csv").open(newline="", encoding="utf-8") as file:
+        relu_history = list(csv.DictReader(file))
+    relu_epochs = [int(row["epoch"]) for row in relu_history]
+else:
+    model = keras.Sequential([
+        keras.Input(shape=(28, 28)),
+        layers.Flatten(),
+        layers.Dense(128, activation="relu"),
+        layers.Dense(64, activation="relu"),
+        layers.Dense(10, activation="softmax"),
+    ])
 
 # compile() 配置怎样学习；fit() 才真正执行训练。
 model.compile(
@@ -52,13 +75,11 @@ history = model.fit(
 metrics = history.history
 epochs = range(1, len(metrics["loss"]) + 1)
 
-experiment_dir = Path(__file__).resolve().parent
-results_dir = experiment_dir / "results"
 checkpoints_dir = experiment_dir / "checkpoints"
 results_dir.mkdir(exist_ok=True)
 checkpoints_dir.mkdir(exist_ok=True)
 
-history_path = results_dir / "training_history.csv"
+history_path = results_dir / f"training_history{suffix}.csv"
 with history_path.open("w", newline="", encoding="utf-8") as file:
     writer = csv.writer(file)
     writer.writerow(["epoch", "loss", "accuracy", "val_loss", "val_accuracy"])
@@ -71,18 +92,25 @@ with history_path.open("w", newline="", encoding="utf-8") as file:
 plt.switch_backend("Agg")
 fig, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 for ax, metric in zip(axes, ("loss", "accuracy")):
-    ax.plot(epochs, metrics[metric], marker="o", label="Train")
-    ax.plot(epochs, metrics[f"val_{metric}"], marker="s", linestyle="--", label="Validation")
+    for split, style, marker in [("Train", "-", "o"), ("Validation", "--", "s")]:
+        key = metric if split == "Train" else f"val_{metric}"
+        if args.linear:
+            relu_values = [float(row[key]) for row in relu_history]
+            ax.plot(relu_epochs, relu_values, color="tab:blue", linestyle=style,
+                    marker=marker, label=f"A (ReLU) {split}")
+        label = f"B (linear) {split}" if args.linear else split
+        color = "tab:orange" if args.linear or split == "Validation" else "tab:blue"
+        ax.plot(epochs, metrics[key], color=color, linestyle=style, marker=marker, label=label)
     ax.set(xlabel="Epoch", ylabel=metric.capitalize(), xticks=list(epochs))
     ax.grid(alpha=0.25)
     ax.legend()
 
-curves_path = results_dir / "training_curves.png"
+curves_path = results_dir / ("relu_comparison.png" if args.linear else "training_curves.png")
 fig.savefig(curves_path, dpi=150)
 plt.close(fig)
 
 # 保存第 10 轮结束时的完整模型，留到下一阶段做测试。
-model_path = checkpoints_dir / "mnist_mlp.keras"
+model_path = checkpoints_dir / f"mnist_mlp{suffix}.keras"
 model.save(model_path)
 print(f"训练历史：{history_path}")
 print(f"训练曲线：{curves_path}")

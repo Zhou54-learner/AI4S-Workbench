@@ -1,6 +1,6 @@
 # MNIST MLP with Keras
 
-**状态：第 1–3 步已运行｜10 轮训练完成，尚未进行独立测试**
+**状态：第 1–4 步已运行｜基线及 ReLU 对照各训练 10 轮，尚未进行独立测试**
 
 这是 AI4S Workbench 的第一个小型动手实践。初步目标是借助 Keras 和 MNIST 手写数字识别任务，亲自走通神经网络的基础机器学习流程。
 
@@ -45,7 +45,7 @@ $env:KERAS_BACKEND = 'tensorflow'
 
 ## 第 3 步：模型训练
 
-[train.py](train.py) 复用第 2 步的网络。从原始训练集按种子 `42` 打乱索引，分出 54,000 张训练图片和 6,000 张验证图片；两组索引无重叠，图片均为 `float32`，像素范围为 `[0.0, 1.0]`。原始 10,000 张测试图片保持原样，不参与训练、验证或评价。
+[train.py](train.py) 不加参数时训练模型 A，复用第 2 步的 ReLU 网络。从原始训练集按种子 `42` 打乱索引，分出 54,000 张训练图片和 6,000 张验证图片；两组索引无重叠，图片均为 `float32`，像素范围为 `[0.0, 1.0]`。原始 10,000 张测试图片保持原样，不参与训练、验证或评价。
 
 2026-11-24 在 Windows CPU 上用仓库 `.venv` 实际运行（Python 3.12.14、TensorFlow 后端；版本见 [requirements.txt](requirements.txt)）。配置为 Adam（学习率 `0.001`）、Sparse Categorical Crossentropy、Accuracy、10 个 Epoch、Batch Size 128。每轮 422 个批次，最后一批 112 张。固定种子用于划分和初始化，跨环境不保证数值完全相同。
 
@@ -64,11 +64,37 @@ $env:CUDA_VISIBLE_DEVICES = '-1'
 
 ![10 轮训练与验证的 Loss、Accuracy 曲线](results/training_curves.png)
 
-本地 `checkpoints/mnist_mlp.keras` 保存的是第 10 轮结束时的完整模型，不是按验证指标挑选的检查点。已验证可以重新加载；模型文件不纳入 Git。重跑脚本会写入相同的输出路径。
+本地 `checkpoints/mnist_mlp.keras` 保存的是第 10 轮结束时的完整模型，不是按验证指标挑选的检查点。已验证可以重新加载；模型文件不纳入 Git。不加 `--linear` 重跑会写入模型 A 的原有输出路径。
+
+## 第 4 步：ReLU 对照实验
+
+- **模型 A（ReLU）**：读取提交 `1ebc3db` 的[逐轮历史](results/training_history.csv)作为基线，不重训。
+- **模型 B（linear）**：学习者亲手将两个隐藏层的激活设为 `linear`。隐藏层仍为 128 和 64 个单元，输出层仍为 10 类 Softmax。两个模型各有 109,386 个可训练参数。
+
+2026-11-24 在相同的 Windows CPU `.venv` 和 TensorFlow 后端运行 B，依赖版本与第 3 步一致。复用种子 `42`、54,000 / 6,000 的训练／验证划分、`float32` 归一化，以及 Adam（学习率 `0.001`）、稀疏分类交叉熵、Accuracy、10 轮与 Batch Size 128 的训练设置。未使用独立测试集，未增加早停、正则化或调参。
+
+沿用第 3 步的 PowerShell 环境变量设置，在仓库根目录把运行命令改为：
+
+```powershell
+& "$venv/Scripts/python.exe" -X utf8 '.\experiments\mnist-mlp-keras\train.py' --linear
+```
+
+第 10 轮实测：
+
+| 模型 | 训练 Loss | 训练 Accuracy | 验证 Loss | 验证 Accuracy |
+| --- | ---: | ---: | ---: | ---: |
+| A（ReLU） | 0.0224 | 99.41% | 0.1115 | 97.05% |
+| B（linear） | 0.2620 | 92.60% | 0.3004 | 92.20% |
+
+模型 B 的逐轮原始指标见 [training_history_linear.csv](results/training_history_linear.csv)。下图蓝色为 A、橙色为 B，实线为训练、虚线为验证。
+
+![有无隐藏层 ReLU 的训练与验证 Loss、Accuracy 对比](results/relu_comparison.png)
+
+本地 `checkpoints/mnist_mlp_linear.keras` 保存第 10 轮结束时的模型 B，已验证可以重新加载，模型文件不纳入 Git。运行前后核对了 SHA-256，模型 A 的 CSV、曲线和模型均未改变。本次仅记录固定划分下各一次运行的结果，不代表独立测试表现。
 
 ## 后续
 
-独立测试集评价及 ReLU 对照均未开展，后续由学习者安排。
+独立测试集评价尚未开展。对照结果的分析和后续步骤由学习者安排。
 
 ## 实验记录约定
 
