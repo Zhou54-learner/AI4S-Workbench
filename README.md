@@ -12,7 +12,8 @@
 | --- | --- |
 | 了解长期学习与研究方向 | [ROADMAP.md](ROADMAP.md) |
 | 查看当前真实进展与下一步 | [STATUS.md](STATUS.md) |
-| 查看第一个计划中的实践 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
+| 查看首个实验与训练结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
+| 阅读理论笔记与手写推导 | [神经网络基础](learning/foundations/neural-network-basics.md) |
 | 使用 Codex / Agent 共同维护 | [AGENTS.md](AGENTS.md) |
 
 ## 内容组织
@@ -27,7 +28,7 @@
 | `projects/` | 独立项目导航 | 外部项目仓库链接、目标、状态与简要信息 |
 | `resources/` | 精选资源 | 官方文档、课程、教材、工具与资源链接 |
 
-**目前仅初始化实际要用的实验目录。** 其余目录出现实际内容时再添加。
+**目前已有首个实验与配套学习笔记。** 其余目录出现实际内容时再添加。
 
 ### 内容归属原则
 
@@ -46,7 +47,7 @@
 
 ## 当前切入点
 
-计划从 **Keras + MNIST 多层感知机（MLP）** 开始，亲手经历数据处理、模型构建、训练、验证、测试和结果解释。实验细节尚待设计；**这里没有宣称代码已实现或模型已训练**。
+从 **Keras + MNIST 多层感知机（MLP）** 开始，已完成数据探索、模型结构检查和 10 轮 CPU 训练，记录了训练与验证指标。独立测试尚未进行。
 
 后续再根据实际需求扩展 AI4S 学习、科研方法验证和小型研究原型。
 

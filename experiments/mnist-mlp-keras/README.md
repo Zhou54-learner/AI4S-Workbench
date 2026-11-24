@@ -1,8 +1,8 @@
 # MNIST MLP with Keras
 
-**状态：待设计｜未实现｜未训练**
+**状态：第 1–3 步已运行｜10 轮训练完成，尚未进行独立测试**
 
-这是 AI4S Workbench 的第一个计划中的小型动手实践。初步目标是借助 Keras 和 MNIST 手写数字识别任务，亲自走通神经网络的基础机器学习流程。
+这是 AI4S Workbench 的第一个小型动手实践。初步目标是借助 Keras 和 MNIST 手写数字识别任务，亲自走通神经网络的基础机器学习流程。
 
 ## 任务边界
 
@@ -11,12 +11,67 @@
 - 主要采用 **Markdown + Python**；如有实际需要再使用 Jupyter Notebook。
 - Codex 可以辅助编码和调试，但模型选择、实验理解与结果判断由学习者参与完成。
 
-## 尚待确定
+## 第 1 步：MNIST 数据探索
 
-详细的网络结构、运行环境、数据划分、训练超参数、对照实验、预期提交文件和结果展示方案，**将在后续专门设计**，不在仓库初始化时提前定稿。
+[inspect_data.py](inspect_data.py) 通过 [Keras 的 MNIST API](https://keras.io/api/datasets/mnist/) 读取原始训练集与测试集。已在 Windows 的仓库虚拟环境中运行：Python 3.12.14、Keras 3.15.1、TensorFlow 2.20.0、NumPy 2.3.5、Matplotlib 3.10.8。
+
+在仓库根目录用 PowerShell 运行：
+
+```powershell
+$venv = (Resolve-Path -LiteralPath '.\.venv').Path.Replace('\', '/')
+$env:KERAS_HOME = "$venv/.keras"
+$env:MPLCONFIGDIR = "$venv/.matplotlib"
+$env:TCL_LIBRARY = "$venv/tcl/tcl8.6"
+$env:TK_LIBRARY = "$venv/tcl/tk8.6"
+& "$venv/Scripts/python.exe" -X utf8 '.\experiments\mnist-mlp-keras\inspect_data.py'
+```
+
+首次运行时数据会下载到 `.venv/.keras/datasets/`，不纳入 Git。Tcl/Tk 的两行设置用于本机 Codex 自带 Python 的绘图窗口，对已能正常弹窗的 Python 可省略。
+
+本次实测：训练图片为 `(60000, 28, 28)`，标签为 `(60000,)`；测试图片为 `(10000, 28, 28)`，标签为 `(10000,)`。原始数组都是 `uint8`，两组图片的像素范围均由 `[0, 255]` 变为 `float32` 的 `[0.0, 1.0]`。训练集首图由 `(28, 28)` 展平为 `(784,)`，并成功显示前 9 张训练图片及真实标签。
+
+## 第 2 步：模型结构与单图前向传播
+
+[inspect_model.py](inspect_model.py) 定义 `28×28 → Flatten(784) → Dense(128, ReLU) → Dense(64, ReLU) → Dense(10, Softmax)`。在仓库根目录用同一虚拟环境运行，无需配置绘图：
+
+```powershell
+$venv = (Resolve-Path -LiteralPath '.\.venv').Path.Replace('\', '/')
+$env:KERAS_HOME = "$venv/.keras"
+$env:KERAS_BACKEND = 'tensorflow'
+& "$venv/Scripts/python.exe" -X utf8 '.\experiments\mnist-mlp-keras\inspect_model.py'
+```
+
+本次 CPU 运行中，三个 Dense 层的参数量分别为 100,480、8,256 和 650，总计 109,386（全部可训练）。训练集首图的真实标签是 5；归一化并添加批次维度后，输入形状为 `(1, 28, 28)`，类型为 `float32`，像素范围为 `[0.0, 1.0]`。未训练模型的输出形状为 `(1, 10)`，本次 Softmax 概率和为 `0.99999994`。权重是随机初始化的，重跑的概率可能不同；概率和接近 1 不代表模型能可靠分类。
+
+## 第 3 步：模型训练
+
+[train.py](train.py) 复用第 2 步的网络。从原始训练集按种子 `42` 打乱索引，分出 54,000 张训练图片和 6,000 张验证图片；两组索引无重叠，图片均为 `float32`，像素范围为 `[0.0, 1.0]`。原始 10,000 张测试图片保持原样，不参与训练、验证或评价。
+
+2026-11-24 在 Windows CPU 上用仓库 `.venv` 实际运行（Python 3.12.14、TensorFlow 后端；版本见 [requirements.txt](requirements.txt)）。配置为 Adam（学习率 `0.001`）、Sparse Categorical Crossentropy、Accuracy、10 个 Epoch、Batch Size 128。每轮 422 个批次，最后一批 112 张。固定种子用于划分和初始化，跨环境不保证数值完全相同。
+
+在仓库根目录用 PowerShell 运行：
+
+```powershell
+$venv = (Resolve-Path -LiteralPath '.\.venv').Path.Replace('\', '/')
+$env:KERAS_HOME = "$venv/.keras"
+$env:MPLCONFIGDIR = "$venv/.matplotlib"
+$env:KERAS_BACKEND = 'tensorflow'
+$env:CUDA_VISIBLE_DEVICES = '-1'
+& "$venv/Scripts/python.exe" -X utf8 '.\experiments\mnist-mlp-keras\train.py'
+```
+
+第 10 轮实测：训练 Loss **0.0224**、Accuracy **99.41%**；验证 Loss **0.1115**、Accuracy **97.05%**。逐轮原始数值见 [training_history.csv](results/training_history.csv)。
+
+![10 轮训练与验证的 Loss、Accuracy 曲线](results/training_curves.png)
+
+本地 `checkpoints/mnist_mlp.keras` 保存的是第 10 轮结束时的完整模型，不是按验证指标挑选的检查点。已验证可以重新加载；模型文件不纳入 Git。重跑脚本会写入相同的输出路径。
+
+## 后续
+
+独立测试集评价及 ReLU 对照均未开展，后续由学习者安排。
 
 ## 实验记录约定
 
 完成后在本目录补充实际可运行的代码、必要依赖说明、运行方式和真实结果；轻量图表可以就地保存在 `results/`。不得用示例预测或未执行代码代替实际验证。
 
-关联：[仓库主页](../../README.md) · [学习路线](../../ROADMAP.md) · [当前进度](../../STATUS.md)。
+关联：[仓库主页](../../README.md) · [学习路线](../../ROADMAP.md) · [当前进度](../../STATUS.md) · [神经网络基础笔记](../../learning/foundations/neural-network-basics.md)。
