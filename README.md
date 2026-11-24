@@ -12,7 +12,7 @@
 | --- | --- |
 | 了解长期学习与研究方向 | [ROADMAP.md](ROADMAP.md) |
 | 查看当前真实进展与下一步 | [STATUS.md](STATUS.md) |
-| 查看首个实验与训练结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
+| 查看首个实验及训练、测试结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
 | 阅读理论笔记与手写推导 | [神经网络基础](learning/foundations/neural-network-basics.md) |
 | 使用 Codex / Agent 共同维护 | [AGENTS.md](AGENTS.md) |
 
@@ -47,7 +47,7 @@
 
 ## 当前切入点
 
-从 **Keras + MNIST 多层感知机（MLP）** 开始，已完成数据探索、模型结构检查和 10 轮 CPU 训练，记录了训练与验证指标。独立测试尚未进行。
+从 **Keras + MNIST 多层感知机（MLP）** 开始，已完成数据探索、模型结构检查、CPU 基线训练、ReLU 对照和独立测试。训练、验证和测试结果均记录在实验目录。
 
 后续再根据实际需求扩展 AI4S 学习、科研方法验证和小型研究原型。
 

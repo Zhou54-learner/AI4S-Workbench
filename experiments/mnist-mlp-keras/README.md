@@ -1,6 +1,6 @@
 # MNIST MLP with Keras
 
-**状态：第 1–4 步已运行｜基线及 ReLU 对照各训练 10 轮，尚未进行独立测试**
+**状态：第 1–5 步已运行｜两个第 10 轮模型均完成独立测试集评价**
 
 这是 AI4S Workbench 的第一个小型动手实践。初步目标是借助 Keras 和 MNIST 手写数字识别任务，亲自走通神经网络的基础机器学习流程。
 
@@ -45,7 +45,7 @@ $env:KERAS_BACKEND = 'tensorflow'
 
 ## 第 3 步：模型训练
 
-[train.py](train.py) 不加参数时训练模型 A，复用第 2 步的 ReLU 网络。从原始训练集按种子 `42` 打乱索引，分出 54,000 张训练图片和 6,000 张验证图片；两组索引无重叠，图片均为 `float32`，像素范围为 `[0.0, 1.0]`。原始 10,000 张测试图片保持原样，不参与训练、验证或评价。
+[train.py](train.py) 不加参数时训练模型 A，复用第 2 步的 ReLU 网络。从原始训练集按种子 `42` 打乱索引，分出 54,000 张训练图片和 6,000 张验证图片；两组索引无重叠，图片均为 `float32`，像素范围为 `[0.0, 1.0]`。原始 10,000 张测试图片在本训练阶段保持原样，不参与训练、验证或评价。
 
 2026-11-24 在 Windows CPU 上用仓库 `.venv` 实际运行（Python 3.12.14、TensorFlow 后端；版本见 [requirements.txt](requirements.txt)）。配置为 Adam（学习率 `0.001`）、Sparse Categorical Crossentropy、Accuracy、10 个 Epoch、Batch Size 128。每轮 422 个批次，最后一批 112 张。固定种子用于划分和初始化，跨环境不保证数值完全相同。
 
@@ -92,9 +92,38 @@ $env:CUDA_VISIBLE_DEVICES = '-1'
 
 本地 `checkpoints/mnist_mlp_linear.keras` 保存第 10 轮结束时的模型 B，已验证可以重新加载，模型文件不纳入 Git。运行前后核对了 SHA-256，模型 A 的 CSV、曲线和模型均未改变。本次仅记录固定划分下各一次运行的结果，不代表独立测试表现。
 
+## 第 5 步：独立测试集评价
+
+[evaluate.py](evaluate.py) 使用 [Keras MNIST](https://keras.io/api/datasets/mnist/) 的原始 10,000 张测试图片，转换为 `float32` 并除以 `255.0`，与训练阶段的预处理一致。只加载本地 `checkpoints/mnist_mlp.keras`（A，ReLU）和 `checkpoints/mnist_mlp_linear.keras`（B，linear）；两者均为第 10 轮结束时的模型。没有重训、修改权重或依据测试结果选择模型或调参，运行前后核对了两个模型文件的 SHA-256。
+
+`main()` 准备数据、依次加载 A 与 B，并为每个模型调用一次 `evaluate_model()`。学习者亲手填写该函数的三个核心调用：`evaluate()` 返回整体 Loss 和 Accuracy；`predict()` 返回 `(10000, 10)` 的逐图类别概率；`argmax` 沿类别轴得到 `(10000,)` 的预测标签。`main()` 用预测标签与真实标签统计混淆矩阵和错分组合，并保存图表。
+
+2026-11-24 在第 3 步同一 Windows CPU `.venv` 中运行（Python 3.12.14、TensorFlow 2.20.0、Keras 3.15.1、NumPy 2.3.5、Matplotlib 3.10.8）。沿用第 3 步的 PowerShell 环境变量设置，在仓库根目录运行：
+
+```powershell
+& "$venv/Scripts/python.exe" -X utf8 '.\experiments\mnist-mlp-keras\evaluate.py'
+```
+
+| 模型 | 测试 Loss | 测试 Accuracy | 正确 | 错误 |
+| --- | ---: | ---: | ---: | ---: |
+| A（ReLU） | 0.0976 | 97.45% | 9,745 | 255 |
+| B（linear） | 0.2926 | 92.18% | 9,218 | 782 |
+
+两模型均错 **198** 张，仅 A 错 **57** 张，仅 B 错 **584** 张；均对 **9,161** 张。[test_results.json](results/test_results.json) 保存未舍入指标、混淆矩阵计数、错分数量及示例索引。已核对两张矩阵的计数均为 10,000，且对角线计数与 `evaluate()` 的 Accuracy 一致。
+
+下图的行是真实数字，列是预测数字，格内数字为图片数。
+
+![模型 A 与 B 的独立测试集混淆矩阵](results/test_confusion_matrices.png)
+
+错分示例按三种组合分组，以种子 `42` 每组不放回抽取两张。`Test #` 是从 0 起算的测试集索引；括号内为模型给**自己预测类别**的概率，显示到 0.1%。六张图只用来展示三种错分组合，不代表整体错分分布。
+
+![错分示例：原图、真实标签、A 与 B 的预测标签及其概率](results/test_error_examples.png)
+
+错分示例图使用 [MNIST 测试图片](https://keras.io/api/datasets/mnist/)（© Yann LeCun、Corinna Cortes），图像放大展示并添加标签与概率标注。该图按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 分享。
+
 ## 后续
 
-独立测试集评价尚未开展。对照结果的分析和后续步骤由学习者安排。
+对照结果和错分现象的进一步分析由学习者安排，不使用这次测试结果回头调参。
 
 ## 实验记录约定
 
