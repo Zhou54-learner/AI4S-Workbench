@@ -26,6 +26,8 @@ AI 提供了骨架和 6 个人工样本的标签及预测值。学习者独立�
 .\.venv\Scripts\python.exe .\practice\mnist-mlp-keras\05-error-analysis.py
 ```
 
+完整过程、来源分工及原始截图索引见 [learning-log.md](learning-log.md)；截图待本地归档核验。最终个人实现提交为 [0155bcd](https://github.com/Zhou54-learner/AI4S-Workbench/commit/0155bcdc4b7abb09303b0c230e53bd3769bc800d)。
+
 ### 纠错记录
 
 1. **区分 PowerShell 和 Python 交互环境（REPL）。** 上面的启动命令在 PowerShell 中执行；看到 `>>>` 时，Python 正在等一条 Python 语句。要执行启动命令，先用 `exit()` 返回 PowerShell。
