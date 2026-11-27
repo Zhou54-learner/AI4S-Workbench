@@ -11,6 +11,18 @@
 - 主要采用 **Markdown + Python**；如有实际需要再使用 Jupyter Notebook。
 - Codex 可以辅助编码和调试，但模型选择、实验理解与结果判断由学习者参与完成。
 
+## 运行安全与自主学习（2026-11-27）
+
+正式实验历史结果保留在本目录 `results/` 和本机 `checkpoints/`；下文记录的是原始正式实验，不是新运行的输出。
+
+- 自主练习请从 [practice/mnist-mlp-keras](../../practice/mnist-mlp-keras/README.md) 开始，不在正式项目目录试错。
+- 重复运行 train.py 时，每次创建唯一的 `runs/train_relu_*/` 或 `runs/train_linear_*/`，其中分别有 results 和 checkpoints，终端打印本次路径。既有正式 CSV、图和模型不会被默认覆盖。
+- linear 训练默认只读原始 ReLU CSV（results/training_history.csv），若希望比较新的 ReLU 运行，需显式传入 `--baseline-history <新运行的 training_history.csv>`。本次对照的基线 CSV 随运行目录保留。
+- evaluate.py 默认加载原来两个第 10 轮模型，新的评价结果写入唯一的 `runs/evaluate_*/results/`。若要指定其他模型，可显式使用 `--model-a <A模型路径> --model-b <B模型路径>`；新 JSON 记录模型来源。这个脚本仍是原始独立测试集评价，不应用于反复选择模型或调参；新扩展实验优先使用验证集。
+- runs 默认不进入 Git。若新结果需要作为正式资产保存，先核实设置、结果、来源及局限，再显式归档；不得自动替换旧结果。
+
+上述输出隔离代码已提交，尚待本地独立副本运行及 SHA-256 核验。下文原始训练和测试结果未重算。
+
 ## 第 1 步：MNIST 数据探索
 
 [inspect_data.py](inspect_data.py) 通过 [Keras 的 MNIST API](https://keras.io/api/datasets/mnist/) 读取原始训练集与测试集。已在 Windows 的仓库虚拟环境中运行：Python 3.12.14、Keras 3.15.1、TensorFlow 2.20.0、NumPy 2.3.5、Matplotlib 3.10.8。
@@ -64,7 +76,7 @@ $env:CUDA_VISIBLE_DEVICES = '-1'
 
 ![10 轮训练与验证的 Loss、Accuracy 曲线](results/training_curves.png)
 
-本地 `checkpoints/mnist_mlp.keras` 保存的是第 10 轮结束时的完整模型，不是按验证指标挑选的检查点。已验证可以重新加载；模型文件不纳入 Git。不加 `--linear` 重跑会写入模型 A 的原有输出路径。
+本地 `checkpoints/mnist_mlp.keras` 保存的是第 10 轮结束时的完整模型，不是按验证指标挑选的检查点。已验证可以重新加载；模型文件不纳入 Git。此路径为已归档的历史模型位置；新运行不再写入此路径。
 
 ## 第 4 步：ReLU 对照实验
 
