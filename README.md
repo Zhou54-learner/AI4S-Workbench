@@ -12,6 +12,7 @@
 | --- | --- |
 | 了解长期学习与研究方向 | [ROADMAP.md](ROADMAP.md) |
 | 查看当前真实进展与下一步 | [STATUS.md](STATUS.md) |
+| 亲手编写、运行和调试代码 | [自主实践工作区](practice/README.md) |
 | 查看首个实验及训练、测试结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
 | 阅读理论笔记与手写推导 | [神经网络基础](learning/foundations/neural-network-basics.md) |
 | 使用 Codex / Agent 共同维护 | [AGENTS.md](AGENTS.md) |
@@ -22,6 +23,7 @@
 
 | 路径 | 职责 | 存放什么 |
 | --- | --- | --- |
+| `practice/` | 自主实践（学习资产） | 亲手编写的代码、独立练习、纠错记录、按版本提取的项目代码 |
 | `learning/` | 知识与能力积累 | 概念解释、数学推导、方法笔记、学习理解 |
 | `experiments/` | 小型实验与原型验证 | 可运行代码、实验设置、评价方式、真实结果与分析 |
 | `research/` | 科研问题与探索性分析 | 问题定义、研究假设、方法构思、待验证问题 |
@@ -29,6 +31,12 @@
 | `resources/` | 精选资源 | 官方文档、课程、教材、工具与资源链接 |
 
 **目前已有首个实验与配套学习笔记。** 其余目录出现实际内容时再添加。
+
+### 双轨协作与版本对齐
+
+`practice/` 与 `experiments/` 并行发展，同在一个 Git 主分支。日常自主学习打开 practice，正式实验另开工作窗口，共用 Python 环境但隔离运行输出。`learning/` 继续承担长期理论与理解记录。
+
+项目代码按学习需要提取，模块 README 记录参考路径、Git commit、学习状态和来源；不自动覆盖个人实现。经审查验证的个人代码可以转入正式项目。临时练习放 practice/scratch，临时运行产物放各自的 outputs/runs；有价值的内容再独立提交。正式实验历史结果不因重复运行而覆盖。
 
 ### 内容归属原则
 
