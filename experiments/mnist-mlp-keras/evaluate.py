@@ -1,4 +1,6 @@
+import argparse
 import json
+import tempfile
 from pathlib import Path
 
 import keras
@@ -62,12 +64,24 @@ def plot_error_examples(images, labels, predictions, probabilities, groups, path
 def main():
     experiment_dir = Path(__file__).resolve().parent
     checkpoints = experiment_dir / "checkpoints"
-    model_paths = {"A": checkpoints / "mnist_mlp.keras", "B": checkpoints / "mnist_mlp_linear.keras"}
+    parser = argparse.ArgumentParser(description="Reproduce the MNIST test evaluation without overwriting archived results.")
+    parser.add_argument("--model-a", type=Path, default=checkpoints / "mnist_mlp.keras")
+    parser.add_argument("--model-b", type=Path, default=checkpoints / "mnist_mlp_linear.keras")
+    args = parser.parse_args()
+    model_paths = {"A": args.model_a.resolve(), "B": args.model_b.resolve()}
+    for name, path in model_paths.items():
+        if not path.is_file():
+            parser.error(f"Model {name} not found: {path}")
+        print(f"模型 {name}（只读）：{path}")
     _, (x_test_raw, y_test) = keras.datasets.mnist.load_data()
     x_test = x_test_raw.astype("float32") / 255.0
 
     predictions, probabilities, matrices = {}, {}, {}
-    report = {"test_images": len(y_test), "models": {}}
+    report = {
+        "test_images": len(y_test),
+        "models": {},
+        "model_sources": {name: str(path) for name, path in model_paths.items()},
+    }
     for name, path in model_paths.items():
         model = keras.models.load_model(path)
         metrics, probs, labels = evaluate_model(model, x_test, y_test)
@@ -98,8 +112,13 @@ def main():
     print("错分数量：", report["error_overlap"])
 
     plt.switch_backend("Agg")
-    results = experiment_dir / "results"
-    results.mkdir(exist_ok=True)
+    # 重复评价只写入独立运行目录，不改写正式测试结果。
+    runs_dir = experiment_dir / "runs"
+    runs_dir.mkdir(exist_ok=True)
+    run_dir = Path(tempfile.mkdtemp(prefix="evaluate_", dir=runs_dir))
+    results = run_dir / "results"
+    results.mkdir()
+    print(f"本次独立评价目录：{results}")
     plot_confusion_matrices(matrices, results / "test_confusion_matrices.png")
     report["error_example_indices"] = plot_error_examples(
         x_test_raw, y_test, predictions, probabilities, groups, results / "test_error_examples.png"
