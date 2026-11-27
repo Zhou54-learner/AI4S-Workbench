@@ -1,5 +1,6 @@
 import argparse
 import csv
+import tempfile
 from pathlib import Path
 
 import keras
@@ -9,7 +10,13 @@ from keras import layers
 
 parser = argparse.ArgumentParser(description="Train the MNIST MLP.")
 parser.add_argument("--linear", action="store_true", help="Train model B without hidden ReLU.")
+parser.add_argument(
+    "--baseline-history", type=Path,
+    help="Optional ReLU history CSV for the linear comparison; defaults to the archived baseline.",
+)
 args = parser.parse_args()
+if args.baseline_history is not None and not args.linear:
+    parser.error("--baseline-history requires --linear")
 suffix = "_linear" if args.linear else ""
 
 seed = 42
@@ -32,7 +39,10 @@ y_val = y_full[val_indices]
 print(f"训练集：{len(x_train):,}，验证集：{len(x_val):,}，测试集：{len(x_test):,}（仅保留）")
 
 experiment_dir = Path(__file__).resolve().parent
-results_dir = experiment_dir / "results"
+baseline_history_path = (
+    args.baseline_history.resolve() if args.baseline_history is not None
+    else experiment_dir / "results" / "training_history.csv"
+)
 
 if args.linear:
     model = keras.Sequential([
@@ -44,7 +54,8 @@ if args.linear:
     ])
 
     # 读取模型 A 的真实训练历史，不重新训练 A。
-    with (results_dir / "training_history.csv").open(newline="", encoding="utf-8") as file:
+    print(f"ReLU 对照历史（只读）：{baseline_history_path}")
+    with baseline_history_path.open(newline="", encoding="utf-8") as file:
         relu_history = list(csv.DictReader(file))
     relu_epochs = [int(row["epoch"]) for row in relu_history]
 else:
@@ -75,9 +86,17 @@ history = model.fit(
 metrics = history.history
 epochs = range(1, len(metrics["loss"]) + 1)
 
-checkpoints_dir = experiment_dir / "checkpoints"
-results_dir.mkdir(exist_ok=True)
-checkpoints_dir.mkdir(exist_ok=True)
+# 每次运行使用唯一目录，原始正式 results/checkpoints 保持不变。
+runs_dir = experiment_dir / "runs"
+runs_dir.mkdir(exist_ok=True)
+run_dir = Path(tempfile.mkdtemp(prefix="train_linear_" if args.linear else "train_relu_", dir=runs_dir))
+results_dir = run_dir / "results"
+checkpoints_dir = run_dir / "checkpoints"
+results_dir.mkdir()
+checkpoints_dir.mkdir()
+if args.linear:
+    (run_dir / "baseline_history.csv").write_bytes(baseline_history_path.read_bytes())
+print(f"本次独立运行目录：{run_dir}")
 
 history_path = results_dir / f"training_history{suffix}.csv"
 with history_path.open("w", newline="", encoding="utf-8") as file:
