@@ -54,3 +54,8 @@ credentials.json
 # Intentionally NOT ignoring experiments/*/results/:
 # lightweight, reviewed figures and summaries may be versioned.
 # Never rely on .gitignore to protect confidential information.
+
+# Personal practice scratch and generated outputs (keep deliberate learning code)
+/practice/scratch/
+/practice/**/outputs/
+# **/runs/ already excludes independent run outputs in both tracks.
