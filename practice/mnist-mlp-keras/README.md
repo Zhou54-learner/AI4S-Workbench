@@ -26,7 +26,7 @@ AI 提供了骨架和 6 个人工样本的标签及预测值。学习者独立�
 .\.venv\Scripts\python.exe .\practice\mnist-mlp-keras\05-error-analysis.py
 ```
 
-完整过程、来源分工及原始截图索引见 [learning-log.md](learning-log.md)；截图待本地归档核验。最终个人实现提交为 [0155bcd](https://github.com/Zhou54-learner/AI4S-Workbench/commit/0155bcdc4b7abb09303b0c230e53bd3769bc800d)。
+完整过程与来源分工见 [learning-log.md](learning-log.md)。[六张原始截图](learning-log.md#原始证据索引)已于 2026-11-27 归档，均与[随包 SHA-256 清单](assets/2026-11-27/SHA256SUMS.txt)一致。最终个人实现提交为 [0155bcd](https://github.com/Zhou54-learner/AI4S-Workbench/commit/0155bcdc4b7abb09303b0c230e53bd3769bc800d)。
 
 ### 纠错记录
 

@@ -24,7 +24,7 @@
 - train.py / evaluate.py 已改为新运行使用唯一 runs 目录，正式历史结果和模型路径保留。改动尚待 Codex 在独立本地副本实际验证。
 - 待本地同步并配置两个 VS Code 工作区，检查共享解释器、输出隔离和既有文件哈希；不重建 Python 环境，不将配置中的本机绝对路径提交公共仓库。
 
-- 学习过程留痕与来源追踪规范已纳入 AGENTS.md；[练习 05 过程日志](practice/mnist-mlp-keras/learning-log.md) 已根据实际对话、截图及最终代码整理。六张截图待本地 Codex 归档和哈希核验，不计为新增学习成果；下一项仍为混淆矩阵。
+- 学习过程留痕与来源追踪规范已纳入 AGENTS.md；[练习 05 过程日志](practice/mnist-mlp-keras/learning-log.md) 已根据实际对话、截图及最终代码整理。六张原始截图已于 2026-11-27 归档，逐张通过原包 SHA-256 清单核验（6/6），见[原始证据索引](practice/mnist-mlp-keras/learning-log.md#原始证据索引)。此次归档不计为新增学习成果；下一项仍为混淆矩阵。
 
 ## 已完成的仓库建设
 

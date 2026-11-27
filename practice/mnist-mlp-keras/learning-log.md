@@ -5,7 +5,7 @@
 ## 2026-11-27｜练习 05：布尔数组与错分统计
 
 - 任务：[05-error-analysis.py](05-error-analysis.py)；项目参考版本 `0211302` 的 evaluate.py。
-- 最终个人实现：[0155bcd](https://github.com/Zhou54-learner/AI4S-Workbench/commit/0155bcdc4b7abb09303b0c230e53bd3769bc800d)。
+- 最终个人实现：[0155bcd](https://github.com/Zhou54-learner/AI4S-Workbench/commit/0155bcdc4b7abb09303b0c230e53bd3769bc800d)；对应的原始截图与校验清单：[a4c6321](https://github.com/Zhou54-learner/AI4S-Workbench/commit/a4c6321c7c05fd8bf7aac50a24f39fb2d8f643b4)。
 - 来源：AI 提供人工样本、任务骨架、原理讲解及纠错提示；学习者亲手实现核心逻辑、修改和本地运行；ChatGPT 据截图检查逻辑，Codex 报告原样复跑并提交。日志由 ChatGPT 根据已有对话、截图及仓库记录事后整理，不冒充当时的个人日记。
 - 数据为 6 个人工样本，不是正式 MNIST 实验结果。
 
@@ -32,18 +32,20 @@
 
 ### 原始证据索引
 
-以下六张截图来自本次真实学习对话，按发送顺序命名。**当前图片文件尚待本地 Codex 从用户提供的原始截图压缩包归档、核验并上传；下表为预期路径，不表示已入库。** 不补造历史错误提交，不重演错误截图。
+以下六张截图来自本次学习对话，按发送顺序列出。2026-11-27，Codex 从学习者提供的 `AI4S-practice05-2026-11-27-evidence.zip` 原样归档，没有使用聊天预览图替代，也没有重演错误、裁剪或重新编码。
 
-| 预期文件（assets/2026-11-27/ 下） | 对应记录 |
+| 原始截图 | 对应记录 |
 | --- | --- |
-| 01-first-attempt.png | 初次核心实现，flatnonzero 输入为计数 |
-| 02-repl-error.png | Python REPL 中误执行 PowerShell 命令 |
-| 03-first-successful-launch.png | 退出 REPL 后成功启动脚本，仅显示输入 |
-| 04-count-check-false.png | 正确索引与错误的总数检查，输出 False；注释提出 len 方案 |
-| 05-count-check-true.png | 总数检查修正为 True，输出增加文字说明 |
-| 06-final-output.png | 删除无用变量，sep 换行，最终运行输出 |
+| [01-first-attempt.png](assets/2026-11-27/01-first-attempt.png) | 初次核心实现，flatnonzero 输入为计数 |
+| [02-repl-error.png](assets/2026-11-27/02-repl-error.png) | Python REPL 中误执行 PowerShell 命令 |
+| [03-first-successful-launch.png](assets/2026-11-27/03-first-successful-launch.png) | 退出 REPL 后成功启动脚本，仅显示输入 |
+| [04-count-check-false.png](assets/2026-11-27/04-count-check-false.png) | 正确索引与错误的总数检查，输出 False；注释提出 len 方案 |
+| [05-count-check-true.png](assets/2026-11-27/05-count-check-true.png) | 总数检查修正为 True，输出增加文字说明 |
+| [06-final-output.png](assets/2026-11-27/06-final-output.png) | 删除无用变量，sep 换行，最终运行输出 |
 
-归档后由 Codex 将文件名改为对应相对链接，记录 SHA-256 核验与实际证据提交号；若有隐私或缺失问题，保留真实状态。Git 只保留了骨架和最终实现的阶段版本，中间截图是过程证据而非可执行的历史版本。证据支持学习过程的追溯，但不是代码作者身份的绝对证明。
+按[原包 SHA-256 清单](assets/2026-11-27/SHA256SUMS.txt)逐张核验，**6/6 一致**。证据提交中的六张 PNG 和清单与 ZIP 内对应文件逐字节一致。截图中可见仓库账号和本机项目路径，未发现凭据、个人联系方式或敏感科研资料；六张 PNG 均无文本或 EXIF 元数据。
+
+Git 只保留了骨架和最终实现的阶段版本，中间截图是过程证据而非可执行的历史版本。证据支持学习过程的追溯，但不是代码作者身份的绝对证明。
 
 ### 周报素材
 
