@@ -1,0 +1,53 @@
+{
+  "started_utc": "2026-12-01T14:41:18.629754+00:00",
+  "seeds": [
+    42
+  ],
+  "strategies": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "source_commit": "39fa419d083ec13fffd6454f414945c68dae93ca",
+  "train_script_sha256_lf": "aa89642e2d15122719c2d415a05b5638d0cd6d7fa2a97f5d3744e14a6aeb4956",
+  "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+  "uv_managed_base": true,
+  "in_venv": true,
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "logical_cpus": 24,
+  "tensorflow": "2.20.0",
+  "keras": "3.15.1",
+  "numpy": "2.3.5",
+  "floatx": "float32",
+  "devices": [
+    "/device:CPU:0"
+  ],
+  "tf_op_determinism_requested": true,
+  "env": {
+    "KERAS_BACKEND": "tensorflow",
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "TF_DETERMINISTIC_OPS": "1",
+    "TF_ENABLE_ONEDNN_OPTS": null,
+    "TF_NUM_INTRAOP_THREADS": null,
+    "TF_NUM_INTEROP_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "PYTHONHASHSEED": null
+  },
+  "intra_threads": 0,
+  "inter_threads": 0,
+  "jit_compile": false,
+  "npz_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "split_seed": 42,
+  "train_n": 54000,
+  "validation_n": 6000,
+  "train_indices_sha256_le_i32": "f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5",
+  "val_indices_sha256_le_i32": "cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67"
+}

@@ -1,0 +1,6 @@
+# Keep curated numeric outputs and their checksums portable across Git clients.
+*.csv text eol=lf
+# Python wrote these environment snapshots with CRLF on Windows; preserve raw bytes.
+environment.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.txt text eol=lf
+*.png binary

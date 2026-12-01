@@ -1,0 +1,10 @@
+seed,strategy,metrics_equal,compared_metrics,lr_equal_epochs,init_equal,order_equal_epochs,steps_equal_epochs,max_abs_delta_loss,max_abs_delta_accuracy,max_abs_delta_val_loss,max_abs_delta_val_accuracy
+42,F1,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,F2,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,F3,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,F4,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,F5,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,S01,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,S02,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,S03,40,40,10,True,10,10,0.0,0.0,0.0,0.0
+42,S04,40,40,10,True,10,10,0.0,0.0,0.0,0.0
