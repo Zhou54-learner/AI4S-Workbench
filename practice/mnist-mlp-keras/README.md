@@ -1,6 +1,6 @@
 # MNIST MLP：自主代码实践
 
-**练习 05 已完成：布尔数组与错分统计。** 正式 MNIST 实验已完成训练、ReLU 对照和独立测试；学习进度不要求与实验开发同步。
+**E01 自主学习率实验已归档七组；练习 05（布尔数组与错分统计）已完成。** 正式 MNIST 实验已完成训练、ReLU 对照和独立测试；学习进度不要求与实验开发同步。
 
 参考基准：正式项目 [experiments/mnist-mlp-keras](../../experiments/mnist-mlp-keras/README.md)，代码版本 [0211302](https://github.com/Zhou54-learner/AI4S-Workbench/tree/0211302c4c8534be44454a3a770c28ca5dd36a45/experiments/mnist-mlp-keras)。此版本对应正式独立测试阶段；此后的输出保护改动不改变这里的学习基准。理论记录见[神经网络基础](../../learning/foundations/neural-network-basics.md)。
 
@@ -50,4 +50,4 @@ AI 提供了骨架和 6 个人工样本的标签及预测值。学习者独立�
 
 ## E01：学习率敏感性与调度（2026-12-01）
 
-学习者在正式项目 `train.py` 的基础上自行操作、改参和运行了五个固定 LR、S01 分段和 S02 平台降率；三个脚本分别是[固定](E01-learning-rate.py)、[分段](E01-learning-rate-schedule.py)、[平台](E01-learning-rate-adaptive.py)。参考代码在仓库基准 `f06dfdb`，个人脚本保留本机归档时的版本，不补造逐次修改历史。见[七组目录、原图、CSV 与校验清单](assets/2026-12-01-e01/README.md)及[学习日志](learning-log.md#e01学习率实验2026-12-01)。正式复现独立运行；个人脚本及原目录不是正式报告的输出位置。
+学习者在正式项目 `train.py` 的基础上自行操作、改参和运行了五个固定 LR、S01 分段和 S02 平台降率；三个脚本分别是[固定](E01-learning-rate.py)、[分段](E01-learning-rate-schedule.py)、[平台](E01-learning-rate-adaptive.py)。参考代码在仓库基准 `f06dfdb`，个人脚本保留本机归档时的版本，不补造逐次修改历史。见[七组目录、原图、CSV 与校验清单](assets/2026-12-01-e01/README.md)及[学习日志](learning-log.md#e01学习率实验2026-12-01)。[正式复现结果与适用边界](../../experiments/mnist-mlp-keras/e01/REPRODUCTION.md)独立保存；个人脚本及原目录不是正式报告的输出位置。

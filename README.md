@@ -22,6 +22,7 @@
 | 查看当前真实进展与下一步 | [STATUS.md](STATUS.md) |
 | 亲手编写、运行和调试代码 | [自主实践工作区](practice/README.md) |
 | 查看首个实验及训练、测试结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
+| 查看 E01 学习率实验与双轨复现 | [标准报告](experiments/mnist-mlp-keras/e01/README.md) · [双轨对照](experiments/mnist-mlp-keras/e01/REPRODUCTION.md) · [自主证据](practice/mnist-mlp-keras/assets/2026-12-01-e01/README.md) |
 | 阅读理论笔记与手写推导 | [神经网络基础](learning/foundations/neural-network-basics.md) |
 | 使用 Codex / Agent 共同维护 | [AGENTS.md](AGENTS.md) |
 
@@ -67,7 +68,7 @@
 
 ## 当前切入点
 
-从 **Keras + MNIST 多层感知机（MLP）** 开始，已完成数据探索、模型结构检查、CPU 基线训练、ReLU 对照和独立测试。训练、验证和测试结果均记录在实验目录。
+从 **Keras + MNIST 多层感知机（MLP）** 开始，已完成数据探索、模型结构检查、CPU 基线训练、ReLU 对照和独立测试。原阶段的训练、验证和测试结果均记录在实验目录。当前以 E01 的固定学习率扫描、分段降率与平台降率对照学习超参数优化；本轮只评价验证集。
 
 后续再根据实际需求扩展 AI4S 学习、科研方法验证和小型研究原型。
 

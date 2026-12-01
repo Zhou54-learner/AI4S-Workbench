@@ -40,7 +40,7 @@
 ## 当前切入点（随实际工作更新）
 
 - **Keras + MNIST MLP 入门实践**：先走通神经网络训练与评价流程，理解数据、层、参数、损失、优化与泛化之间的关系。
-- 当前具体实施方案、代码和结论尚未确认；以 [STATUS.md](STATUS.md) 和 [实验入口](experiments/mnist-mlp-keras/README.md) 为准。
+- 本阶段借学习率对照优先练习算法原理、工具使用、实验设计和超参数判断；编程能力随真实任务积累，不作为开始实验的门槛。实际完成与证据以 [STATUS.md](STATUS.md) 和 [实验入口](experiments/mnist-mlp-keras/README.md) 为准。
 
 ## 如何维护
 

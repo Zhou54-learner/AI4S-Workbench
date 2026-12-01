@@ -1,0 +1,2 @@
+# Complete local evidence backup contains seven checkpoints; never stage it.
+/E01-originals.local.zip
