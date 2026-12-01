@@ -1,0 +1,4 @@
+# Human originals: preserve their exact bytes (including CRLF) in Git.
+/E01-learning-rate*.py -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/assets/2026-12-01-e01/*/training_history.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/assets/2026-12-01-e01/*/training_curves.png binary
