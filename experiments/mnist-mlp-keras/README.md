@@ -23,6 +23,26 @@
 
 上述输出隔离代码已提交，尚待本地独立副本运行及 SHA-256 核验。下文原始训练和测试结果未重算。
 
+## Windows 本地 Python 环境（2026-12-01）
+
+自主练习和正式项目共用仓库根目录的 `.venv`。基础解释器现为 uv 管理的独立 Windows x64 CPython **3.12.16**，不再依赖 Codex。下文原实验的 Python 3.12.14 和所有结果保留为历史记录；此次只验证环境，未重新运行实验。
+
+[requirements.txt](requirements.txt) 是四个核心库的版本清单；[Windows / CPython 3.12 完整版本快照](requirements-win-py312.txt) 记录从旧环境元数据恢复、在新环境核对过的全部 70 个包，包括原有的 Jupyter 内核与客户端。
+
+在**尚无 `.venv` 的新副本**中，可从仓库根目录的 PowerShell 重建。若没有 uv，先执行 `winget install --id astral-sh.uv -e` 并新开终端。不要对现有 `.venv` 覆盖安装。
+
+```powershell
+if (Test-Path -LiteralPath '.\.venv') { throw '已有 .venv，请先备份。' }
+$request = 'cpython-3.12.16-windows-x86_64-none'
+uv python install $request
+$base = uv python find --system --managed-python $request
+& $base -m venv --without-pip .venv
+uv pip install --python .\.venv\Scripts\python.exe --only-binary :all: -r .\experiments\mnist-mlp-keras\requirements-win-py312.txt
+.\.venv\Scripts\python.exe -m pip check
+```
+
+在 VS Code 和 Notebook 内核选择器中选择仓库的 `.venv/Scripts/python.exe`；本机另有项目内核 `AI4S Workbench (.venv)`。已有终端需重开才会读取新的环境设置。命令行的数据与绘图缓存变量见下一节；迁移已下载的数据时只复制 `.keras/datasets/mnist.npz`，不复制旧解释器或 `site-packages`。独立 Python 自带 Tcl/Tk，不需要设置 `TCL_LIBRARY` 或 `TK_LIBRARY`。
+
 ## 第 1 步：MNIST 数据探索
 
 [inspect_data.py](inspect_data.py) 通过 [Keras 的 MNIST API](https://keras.io/api/datasets/mnist/) 读取原始训练集与测试集。已在 Windows 的仓库虚拟环境中运行：Python 3.12.14、Keras 3.15.1、TensorFlow 2.20.0、NumPy 2.3.5、Matplotlib 3.10.8。
@@ -33,12 +53,10 @@
 $venv = (Resolve-Path -LiteralPath '.\.venv').Path.Replace('\', '/')
 $env:KERAS_HOME = "$venv/.keras"
 $env:MPLCONFIGDIR = "$venv/.matplotlib"
-$env:TCL_LIBRARY = "$venv/tcl/tcl8.6"
-$env:TK_LIBRARY = "$venv/tcl/tk8.6"
 & "$venv/Scripts/python.exe" -X utf8 '.\experiments\mnist-mlp-keras\inspect_data.py'
 ```
 
-首次运行时数据会下载到 `.venv/.keras/datasets/`，不纳入 Git。Tcl/Tk 的两行设置用于本机 Codex 自带 Python 的绘图窗口，对已能正常弹窗的 Python 可省略。
+完整的本地缓存可直接离线加载；需要下载时，数据保存在 `.venv/.keras/datasets/`，不纳入 Git。
 
 本次实测：训练图片为 `(60000, 28, 28)`，标签为 `(60000,)`；测试图片为 `(10000, 28, 28)`，标签为 `(10000,)`。原始数组都是 `uint8`，两组图片的像素范围均由 `[0, 255]` 变为 `float32` 的 `[0.0, 1.0]`。训练集首图由 `(28, 28)` 展平为 `(784,)`，并成功显示前 9 张训练图片及真实标签。
 
