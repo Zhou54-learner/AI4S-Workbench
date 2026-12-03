@@ -23,6 +23,7 @@
 | 亲手编写、运行和调试代码 | [自主实践工作区](practice/README.md) |
 | 查看首个实验及训练、测试结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
 | 查看 E01 学习率实验与双轨复现 | [标准报告](experiments/mnist-mlp-keras/e01/README.md) · [双轨对照](experiments/mnist-mlp-keras/e01/REPRODUCTION.md) · [自主证据](practice/mnist-mlp-keras/assets/2026-12-01-e01/README.md) |
+| 准备 E02-GN01 梯度噪声自主实验 | [参数、分步命令与人工数据自检](practice/mnist-mlp-keras/e02-gn01/README.md)（未运行正式 MNIST 测量） |
 | 阅读理论笔记与手写推导 | [神经网络基础](learning/foundations/neural-network-basics.md) |
 | 使用 Codex / Agent 共同维护 | [AGENTS.md](AGENTS.md) |
 

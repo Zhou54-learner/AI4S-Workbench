@@ -2,6 +2,8 @@
 
 **E01 自主学习率实验已归档七组；练习 05（布尔数组与错分统计）已完成。** 正式 MNIST 实验已完成训练、ReLU 对照和独立测试；学习进度不要求与实验开发同步。
 
+**E02-GN01（2026-12-03）：** [梯度噪声自主实验操作说明](e02-gn01/README.md)。程序和人工数据自检已准备好；E02 的 MNIST 训练与测量待本人启动，不沿用 E01 的已训练权重。
+
 参考基准：正式项目 [experiments/mnist-mlp-keras](../../experiments/mnist-mlp-keras/README.md)，代码版本 [0211302](https://github.com/Zhou54-learner/AI4S-Workbench/tree/0211302c4c8534be44454a3a770c28ca5dd36a45/experiments/mnist-mlp-keras)。此版本对应正式独立测试阶段；此后的输出保护改动不改变这里的学习基准。理论记录见[神经网络基础](../../learning/foundations/neural-network-basics.md)。
 
 | 学习内容 | 对应参考文件 | 当前状态 |
