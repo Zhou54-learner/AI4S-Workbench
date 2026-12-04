@@ -1,8 +1,12 @@
 # Current Status
 
-最后更新：2026-12-03
+最后更新：2026-12-04
 
 > 本文件只反映**已经发生的事情**与**明确的下一步**。路线与方向见 [ROADMAP.md](ROADMAP.md)，实际实验结果以各实验目录记录为准。
+
+## 并行阶段专题（2026-12-04｜Transformer）
+
+已建立 [Attention Is All You Need 专题学习入口](learning/transformer/README.md)，以一篇核心论文的深度理解为优先，第二篇按掌握情况和汇报时间决定。阶段目标为 2026-12-10 汇报准备；[学习计划](learning/transformer/study-plan.md)及[来源入口](learning/transformer/references.md)已整理，正文精读、独立推导、专题实验、PPT 尚未开展。本次为工作组织与计划，不计为学习成果。与 MNIST 基础学习并行，以下原有 E02 状态不变；本次未检查本地执行进展。
 
 ## 当前重点（2026-12-03｜E02-GN01 工程准备）
 
