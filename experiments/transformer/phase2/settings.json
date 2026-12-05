@@ -1,0 +1,6 @@
+{
+  "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+  "seed": 17, "checkpoints": [180, 900, 3000], "conditions": ["l1", "l2", "mixed"],
+  "pairs_per_factor": 96, "probe_seed": 2659, "long_seed": 5381,
+  "long_lengths": [7,12], "long_examples_per_rule": 12
+}

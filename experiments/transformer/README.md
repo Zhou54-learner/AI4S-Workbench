@@ -4,6 +4,8 @@
 
 **先看什么：** 手算核对看 [T0 报告](T0.md)；要选汇报材料或查看诚实的失败结果，看 [训练与机制实验记录](RESULTS.md)。汇报用图有 [SVG、PDF 与 300 dpi PNG](results/figures/)。已有人工笔记和练习没有搬移或改写。
 
+第二阶段：[多步失败诊断与改进报告](phase2/REPORT.md) · [训练复验及学习资源索引](phase2/README.md)。
+
 ## 快速启动（从仓库根目录，PowerShell）
 
 本机实际环境：uv 0.13.10 管理的 CPython 3.12.16，复用原 `.venv`；TensorFlow 2.20.0、Keras 3.15.1、NumPy 2.3.5、Matplotlib 3.10.8，Windows x86-64，CPU。未升级训练环境。独立环境可按这四个包版本安装，不要覆盖原环境。无需下载数据或安装绘图字体。

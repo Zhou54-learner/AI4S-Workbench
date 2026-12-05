@@ -1,0 +1,72 @@
+{
+  "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+  "models": [
+    {
+      "kind": "transformer",
+      "seed": 17,
+      "update": 3000,
+      "run": "20261205T133611121493Z-p2-transformer-mixed-17",
+      "filename": "u3000.weights.h5",
+      "sha256": "e7a5f7e878ae1605f63d42526c7338a6bad051dd7404cd74fedc3d3f7d53a254"
+    },
+    {
+      "kind": "transformer",
+      "seed": 29,
+      "update": 3000,
+      "run": "20261205T133839067096Z-p2-transformer-mixed-29",
+      "filename": "u3000.weights.h5",
+      "sha256": "de23f3b2ee20156dbbfc78df39b5c5bb04291290d95e9a08aa6beed2999c2f09"
+    },
+    {
+      "kind": "aligned",
+      "seed": 17,
+      "update": 3000,
+      "run": "20261205T133839071649Z-p2-aligned-mixed-17",
+      "filename": "u3000.weights.h5",
+      "sha256": "92d2f658ae9efee2af95f6561efa7a89afe2b9c62d29902b89ead01fae81f8af"
+    },
+    {
+      "kind": "aligned",
+      "seed": 29,
+      "update": 3000,
+      "run": "20261205T133839071649Z-p2-aligned-mixed-29",
+      "filename": "u3000.weights.h5",
+      "sha256": "1b5115f2c3ffe49f5a600c42867dd99a308d4fd7d64c920ff2a5838cf64e2c98"
+    },
+    {
+      "kind": "single",
+      "seed": 17,
+      "update": 0,
+      "run": "20261205T120949730924Z-b-single-17",
+      "filename": "model.weights.h5",
+      "sha256": "48420c578a8c346baa39835db54f9fe184278850b389ab1f5d99ba2d9bc01bdc",
+      "tensor_sha256": "843d071e6fb5df98806d4b9c879c13b1cf66c05e1b7099743ff0cea84f791ba8"
+    },
+    {
+      "kind": "single",
+      "seed": 29,
+      "update": 0,
+      "run": "20261205T121048947744Z-b-single-29",
+      "filename": "model.weights.h5",
+      "sha256": "a309d9ca2df59c97d9fa1e9590cb5d6719e7593543ffc7be38c87f4b1893a7b9",
+      "tensor_sha256": "08bcc4706099bcf398b106003525a875dd4e9f82a60687f6780f7cbc9fe2db3f"
+    }
+  ],
+  "new_rules": 64,
+  "short": [
+    2,
+    6
+  ],
+  "long": [
+    7,
+    12
+  ],
+  "per_rule": [
+    10,
+    12
+  ],
+  "primary": "AR exact sequence, separately short and long",
+  "secondary": "TF/AR per-step CE and accuracy, final-state accuracy",
+  "rule_rng": "Python Random; random 63-bit seed generated after freeze; reject historical rules and within-cohort duplicates",
+  "selection": "all six frozen endpoints; no tuning, no seed/epoch selection"
+}

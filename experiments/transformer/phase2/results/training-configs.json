@@ -1,0 +1,254 @@
+[
+  {
+    "kind": "transformer",
+    "condition": "l1",
+    "seed": 17,
+    "source": "20261205T133611121493Z-p2-transformer-l1-17",
+    "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "epochs": 12,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "examples": [
+      1920,
+      320
+    ],
+    "tokens_per_epoch": 1920,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "kind": "transformer",
+    "condition": "l2",
+    "seed": 17,
+    "source": "20261205T133611121493Z-p2-transformer-l2-17",
+    "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "epochs": 12,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "examples": [
+      1920,
+      320
+    ],
+    "tokens_per_epoch": 3840,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "kind": "transformer",
+    "condition": "mixed",
+    "seed": 17,
+    "source": "20261205T133611121493Z-p2-transformer-mixed-17",
+    "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "epochs": 12,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "examples": [
+      1920,
+      320
+    ],
+    "tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "kind": "aligned",
+    "condition": "mixed",
+    "seed": 29,
+    "source": "20261205T133839071649Z-p2-aligned-mixed-29",
+    "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "epochs": 12,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "examples": [
+      1920,
+      320
+    ],
+    "tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "kind": "transformer",
+    "condition": "mixed",
+    "seed": 29,
+    "source": "20261205T133839067096Z-p2-transformer-mixed-29",
+    "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "epochs": 12,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "examples": [
+      1920,
+      320
+    ],
+    "tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "kind": "aligned",
+    "condition": "mixed",
+    "seed": 17,
+    "source": "20261205T133839071649Z-p2-aligned-mixed-17",
+    "baseline": "7d0ca6f255cd8d6ef12625fe8ba5e7c630a9b811",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "epochs": 12,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "examples": [
+      1920,
+      320
+    ],
+    "tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  }
+]

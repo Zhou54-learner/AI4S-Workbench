@@ -1,0 +1,9 @@
+{
+  "raw_files": 28,
+  "prediction_rows": 44608,
+  "scored_rows": 702,
+  "validated_model_pairs": 3744,
+  "new_rules": 64,
+  "old_rule_overlap": 0,
+  "passed": true
+}
