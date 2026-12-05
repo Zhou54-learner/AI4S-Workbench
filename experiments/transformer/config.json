@@ -1,0 +1,12 @@
+{
+  "split_seed": 20261205, "training_seeds": [17, 29, 43], "threads": 6,
+  "t0": {"epsilon": 0.000001, "lr": 0.1, "fd_limit": 1e-7, "tape_limit": 1e-12},
+  "a": {"n": 3, "m": 2, "rules": [24,6,6], "lengths": [1,1], "queries": [6,6,6]},
+  "b": {"n": 5, "m": 3, "rules": [192,32,32], "lengths": [1,1], "queries": [15,15,15]},
+  "seq": {"n": 5, "m": 3, "rules": [192,32,32], "lengths": [2,6], "queries": [10,10,10]},
+  "single": {"key_dim": 16, "epochs": 65, "batch": 64, "lr": 0.012},
+  "multi": {"dimension": 32, "heads": 4, "epochs": 24, "batch": 64, "lr": 0.003},
+  "transformer": {"dimension": 64, "heads": 4, "ff": 128, "enc_layers": 2, "dec_layers": 2, "dropout": 0.1, "epochs": 12, "batch": 128, "lr": 0.0003},
+  "diagnostic": {"tiny_n": 16, "max_steps": 240, "threshold": 0.99, "smoke_n": 32},
+  "evaluation": {"long_lengths": [7,12], "examples_per_rule_length": 2, "pairs": 96, "control_epochs": 8}
+}

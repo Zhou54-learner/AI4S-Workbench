@@ -1,8 +1,12 @@
 # Current Status
 
-最后更新：2026-12-04
+最后更新：2026-12-05
 
 > 本文件只反映**已经发生的事情**与**明确的下一步**。路线与方向见 [ROADMAP.md](ROADMAP.md)，实际实验结果以各实验目录记录为准。
+
+## 工程实测（2026-12-05｜Mini Transformer Lab）
+
+[实验入口与快速启动](experiments/transformer/README.md) · [T0 数学核验](experiments/transformer/T0.md) · [T1–T3 运行记录](experiments/transformer/RESULTS.md)。AI 工程实施与复验：49 个参数的中心差分最大绝对误差 1.82×10⁻¹⁰；单步模型在固定划分的未见规则上准确率 100%。完整小模型通过 16 条样本过拟合，但未知规则 L=2–6 的自由生成整序列准确率三种子均值仅 1.98%。已归档成对反事实、顺序对照、长度外推及 MLP/LSTM 对照，未将工程运行计为个人掌握或新的科研结论。原有学习笔记和 MNIST 练习未改写。
 
 ## 并行阶段专题（2026-12-04｜Transformer）
 

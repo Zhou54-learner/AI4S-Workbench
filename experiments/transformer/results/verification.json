@@ -1,0 +1,7 @@
+{
+  "split_episode_rows": 6616,
+  "prediction_rows": 17580,
+  "model_pair_evaluations": 2934,
+  "metrics_steps_pairs": "recomputed from raw predictions",
+  "passed": true
+}

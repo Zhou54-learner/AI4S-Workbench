@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "system": "Windows",
+  "machine": "AMD64",
+  "tensorflow": "2.20.0",
+  "keras": "3.15.1",
+  "numpy": "2.3.5",
+  "devices": [
+    "CPU"
+  ],
+  "intra_threads": 6,
+  "inter_threads": 1,
+  "determinism": true
+}

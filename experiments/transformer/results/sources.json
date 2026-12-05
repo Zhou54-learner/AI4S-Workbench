@@ -1,0 +1,396 @@
+{
+  "t0": "20261205T120930134117Z-t0",
+  "diagnostic": "20261205T120934603732Z-seq-diagnostic-17",
+  "training": [
+    {
+      "task": "a",
+      "kind": "single",
+      "seed": 17,
+      "run": "20261205T120946600194Z-a-single-17",
+      "options": {
+        "key_dim": 16,
+        "epochs": 65,
+        "batch": 64,
+        "lr": 0.012
+      },
+      "weight_sha256": "cf1089802c122bebf1d3d252ac6a10fe44e895391cfad79d24ca806c05619f71"
+    },
+    {
+      "task": "b",
+      "kind": "single",
+      "seed": 17,
+      "run": "20261205T120949730924Z-b-single-17",
+      "options": {
+        "key_dim": 16,
+        "epochs": 65,
+        "batch": 64,
+        "lr": 0.012
+      },
+      "weight_sha256": "48420c578a8c346baa39835db54f9fe184278850b389ab1f5d99ba2d9bc01bdc"
+    },
+    {
+      "task": "b",
+      "kind": "multi",
+      "seed": 17,
+      "run": "20261205T120954713928Z-b-multi-17",
+      "options": {
+        "dimension": 32,
+        "heads": 4,
+        "epochs": 24,
+        "batch": 64,
+        "lr": 0.003
+      },
+      "weight_sha256": "d007356d154fcb2d48ae357cb019d696ca12b0b0d73c39800a23fab43a64fbe1"
+    },
+    {
+      "task": "seq",
+      "kind": "transformer",
+      "seed": 17,
+      "run": "20261205T121000965425Z-seq-transformer-17",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "aa3909e64209f12cbdbce682f3107307aec680368255b07db0002d35219f4e28"
+    },
+    {
+      "task": "seq",
+      "kind": "final-pe",
+      "seed": 17,
+      "run": "20261205T121019089909Z-seq-final-pe-17",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 8,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "10f1694a00aa99c415bfe6e10d41e5cf5546a559ee762f9f553c675f01dd3203"
+    },
+    {
+      "task": "seq",
+      "kind": "final-set",
+      "seed": 17,
+      "run": "20261205T121027211814Z-seq-final-set-17",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 8,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "2e57750f2afe29c49901d0b5c2bef73b976620402adecf700c3c5accb9875f85"
+    },
+    {
+      "task": "seq",
+      "kind": "mlp",
+      "seed": 17,
+      "run": "20261205T121035316880Z-seq-mlp-17",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "f677e75c6e27138ba4e49f7fde91dc33b7e9497810c83c90c9abe0150e52f05b"
+    },
+    {
+      "task": "seq",
+      "kind": "lstm",
+      "seed": 17,
+      "run": "20261205T121040103859Z-seq-lstm-17",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "e612cab451e458c2d7e670197cefa50cf2987b78ca2345fed7a52a3c154e0ec5"
+    },
+    {
+      "task": "a",
+      "kind": "single",
+      "seed": 29,
+      "run": "20261205T121045795691Z-a-single-29",
+      "options": {
+        "key_dim": 16,
+        "epochs": 65,
+        "batch": 64,
+        "lr": 0.012
+      },
+      "weight_sha256": "2b5bfed1a2a128f059badf39aaa5f9a615f7fa3d4482e0ebd29d0495dddfdd3a"
+    },
+    {
+      "task": "b",
+      "kind": "single",
+      "seed": 29,
+      "run": "20261205T121048947744Z-b-single-29",
+      "options": {
+        "key_dim": 16,
+        "epochs": 65,
+        "batch": 64,
+        "lr": 0.012
+      },
+      "weight_sha256": "a309d9ca2df59c97d9fa1e9590cb5d6719e7593543ffc7be38c87f4b1893a7b9"
+    },
+    {
+      "task": "b",
+      "kind": "multi",
+      "seed": 29,
+      "run": "20261205T121053835330Z-b-multi-29",
+      "options": {
+        "dimension": 32,
+        "heads": 4,
+        "epochs": 24,
+        "batch": 64,
+        "lr": 0.003
+      },
+      "weight_sha256": "5cfd37cacb4919f9cedead0f895e4b6a356a9a2150f9fa2bbfc1e318cd5d5439"
+    },
+    {
+      "task": "seq",
+      "kind": "transformer",
+      "seed": 29,
+      "run": "20261205T121059863193Z-seq-transformer-29",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "09447a0b1afce6b73886fe5c7a170ac560a90f08f80fc7b2a7fbcc4525829ab8"
+    },
+    {
+      "task": "seq",
+      "kind": "final-pe",
+      "seed": 29,
+      "run": "20261205T121118033917Z-seq-final-pe-29",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 8,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "205fd005be2f9f3e922a710b9c711ddabd67f073227fb147488eaf89f428aa04"
+    },
+    {
+      "task": "seq",
+      "kind": "final-set",
+      "seed": 29,
+      "run": "20261205T121126164759Z-seq-final-set-29",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 8,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "575ffe47d591b586bbefad89f310d71229c200d71573ea6fe2872f5a98e8178e"
+    },
+    {
+      "task": "seq",
+      "kind": "mlp",
+      "seed": 29,
+      "run": "20261205T121134208344Z-seq-mlp-29",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "c740cf12d699c823ebcbdef63ec11c5ad5606721987deedf44c1c837d962ee8d"
+    },
+    {
+      "task": "seq",
+      "kind": "lstm",
+      "seed": 29,
+      "run": "20261205T121139077034Z-seq-lstm-29",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "b2b5a46263e29ad67b16fd4daaeb889b817a7b69db72a39e9bcc127b2d82a3cd"
+    },
+    {
+      "task": "a",
+      "kind": "single",
+      "seed": 43,
+      "run": "20261205T121144688240Z-a-single-43",
+      "options": {
+        "key_dim": 16,
+        "epochs": 65,
+        "batch": 64,
+        "lr": 0.012
+      },
+      "weight_sha256": "b3c50f8979e6a46e7ad0423a51d77c0de6819c4810f03df6da3d48ccdf326fed"
+    },
+    {
+      "task": "b",
+      "kind": "single",
+      "seed": 43,
+      "run": "20261205T121147790286Z-b-single-43",
+      "options": {
+        "key_dim": 16,
+        "epochs": 65,
+        "batch": 64,
+        "lr": 0.012
+      },
+      "weight_sha256": "8b5af7b9ef5826778b2b0b980e98935fad0524fdeee19f203b87a33ed5e10bb4"
+    },
+    {
+      "task": "b",
+      "kind": "multi",
+      "seed": 43,
+      "run": "20261205T121152660282Z-b-multi-43",
+      "options": {
+        "dimension": 32,
+        "heads": 4,
+        "epochs": 24,
+        "batch": 64,
+        "lr": 0.003
+      },
+      "weight_sha256": "ca2895c3a6c466f814c9d915e439234aac9fecf374ff8939f51eb6566b9b6426"
+    },
+    {
+      "task": "seq",
+      "kind": "transformer",
+      "seed": 43,
+      "run": "20261205T121158746938Z-seq-transformer-43",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "b727201f89f29fcf93992b65ddd12ab2763502f4e177fec0eb3786633ea8a821"
+    },
+    {
+      "task": "seq",
+      "kind": "final-pe",
+      "seed": 43,
+      "run": "20261205T121217038964Z-seq-final-pe-43",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 8,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "c098679ccc6ffec09dbfed13fb16c4bc4d789e8f4832295ae348743309d1a47e"
+    },
+    {
+      "task": "seq",
+      "kind": "final-set",
+      "seed": 43,
+      "run": "20261205T121225244775Z-seq-final-set-43",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 8,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "3187489fb8e209852d5edcd92b51b089389c6aa4e6ca05581c30db4911f0dee5"
+    },
+    {
+      "task": "seq",
+      "kind": "mlp",
+      "seed": 43,
+      "run": "20261205T121233556511Z-seq-mlp-43",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "b75fffadfd9506a3138a2166a51597f95c193907d72bc87c6eae6b86e6088a83"
+    },
+    {
+      "task": "seq",
+      "kind": "lstm",
+      "seed": 43,
+      "run": "20261205T121238495524Z-seq-lstm-43",
+      "options": {
+        "dimension": 64,
+        "heads": 4,
+        "ff": 128,
+        "enc_layers": 2,
+        "dec_layers": 2,
+        "dropout": 0.1,
+        "epochs": 12,
+        "batch": 128,
+        "lr": 0.0003
+      },
+      "weight_sha256": "96032ca6de3ee5f3e4d0a17caa1d1c3e56808a3f1caedfcc7b096a00ba1f3d5d"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 17,
+  "training_examples": 16,
+  "initial_ce": 2.054898738861084,
+  "last": {
+    "step": 150,
+    "loss": 0.11599786579608917,
+    "teacher_token": 1.0
+  },
+  "free_running": {
+    "n": 16,
+    "tokens": 56,
+    "token_acc": 1.0,
+    "final_acc": 1.0,
+    "sequence_acc": 1.0
+  },
+  "mixed_train_tokens": 123,
+  "validation_smoke": 32,
+  "smoke_loss": 1.9685046672821045
+}

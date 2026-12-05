@@ -1,0 +1,72 @@
+{
+  "splits": {
+    "train": {
+      "rules": 192,
+      "examples": 2880,
+      "unique_queries": 2880,
+      "starts": [
+        576,
+        576,
+        576,
+        576,
+        576
+      ],
+      "operations": [
+        960,
+        960,
+        960
+      ]
+    },
+    "val": {
+      "rules": 32,
+      "examples": 480,
+      "unique_queries": 480,
+      "starts": [
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "operations": [
+        160,
+        160,
+        160
+      ]
+    },
+    "test": {
+      "rules": 32,
+      "examples": 480,
+      "unique_queries": 480,
+      "starts": [
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "operations": [
+        160,
+        160,
+        160
+      ]
+    }
+  },
+  "cross_split": {
+    "train-val": {
+      "shared_rules": 0,
+      "shared_semantic_samples": 0,
+      "shared_ordered_samples": 0
+    },
+    "train-test": {
+      "shared_rules": 0,
+      "shared_semantic_samples": 0,
+      "shared_ordered_samples": 0
+    },
+    "val-test": {
+      "shared_rules": 0,
+      "shared_semantic_samples": 0,
+      "shared_ordered_samples": 0
+    }
+  }
+}
