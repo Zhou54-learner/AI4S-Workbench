@@ -1,0 +1,412 @@
+[
+  {
+    "source": "20261205T142628944608Z-p3-train-C0-17",
+    "seed": 17,
+    "condition": "C0",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "2d11b586dec64bbfcb53f6fc0a7f777f9f6976a1903067094833062642ebfb49",
+    "params": 181317,
+    "validation_signal_sha256": "76e0f951bd5c81edc9ac764710cc83708588513bf178cedc69183c46fd302512",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T142628944608Z-p3-train-C1-17",
+    "seed": 17,
+    "condition": "C1",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "2d11b586dec64bbfcb53f6fc0a7f777f9f6976a1903067094833062642ebfb49",
+    "params": 181317,
+    "validation_signal_sha256": "28fe65d425477efd1b9c8253e655d5232b3f9fc52862642d52babf87a8708505",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T142628944608Z-p3-train-C2-17",
+    "seed": 17,
+    "condition": "C2",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "2d11b586dec64bbfcb53f6fc0a7f777f9f6976a1903067094833062642ebfb49",
+    "params": 181317,
+    "validation_signal_sha256": "81c4b7a0547e0f1a6a2d076fe065a422aa359df8cd320dfbbd6620f85ba555e3",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T142628944608Z-p3-train-C3-17",
+    "seed": 17,
+    "condition": "C3",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "2d11b586dec64bbfcb53f6fc0a7f777f9f6976a1903067094833062642ebfb49",
+    "params": 181317,
+    "validation_signal_sha256": "fec91cdf721cfc3a2d1496fc6af842717d38cf73e2286f5e57ad73de71b16653",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T142933266463Z-p3-train-C4-17",
+    "seed": 17,
+    "condition": "C4",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "2d11b586dec64bbfcb53f6fc0a7f777f9f6976a1903067094833062642ebfb49",
+    "params": 181317,
+    "validation_signal_sha256": "3e937abedeeb9999b78fadda2bb39c9ece198cddf3992ceb192b59ba834bfd67",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T142934325820Z-p3-train-C0-29",
+    "seed": 29,
+    "condition": "C0",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "6880f70d4747a80959b146269492ef9c3da30c5f634c5824a3dac0b09643df96",
+    "params": 181317,
+    "validation_signal_sha256": "76e0f951bd5c81edc9ac764710cc83708588513bf178cedc69183c46fd302512",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T142935107112Z-p3-train-C1-29",
+    "seed": 29,
+    "condition": "C1",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "6880f70d4747a80959b146269492ef9c3da30c5f634c5824a3dac0b09643df96",
+    "params": 181317,
+    "validation_signal_sha256": "28fe65d425477efd1b9c8253e655d5232b3f9fc52862642d52babf87a8708505",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T142936429721Z-p3-train-C2-29",
+    "seed": 29,
+    "condition": "C2",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "6880f70d4747a80959b146269492ef9c3da30c5f634c5824a3dac0b09643df96",
+    "params": 181317,
+    "validation_signal_sha256": "81c4b7a0547e0f1a6a2d076fe065a422aa359df8cd320dfbbd6620f85ba555e3",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T143236025301Z-p3-train-C3-29",
+    "seed": 29,
+    "condition": "C3",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "6880f70d4747a80959b146269492ef9c3da30c5f634c5824a3dac0b09643df96",
+    "params": 181317,
+    "validation_signal_sha256": "fec91cdf721cfc3a2d1496fc6af842717d38cf73e2286f5e57ad73de71b16653",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  },
+  {
+    "source": "20261205T143237712656Z-p3-train-C4-29",
+    "seed": 29,
+    "condition": "C4",
+    "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed",
+    "optimizer": "Adam",
+    "options": {
+      "dimension": 64,
+      "heads": 4,
+      "ff": 128,
+      "enc_layers": 2,
+      "dec_layers": 2,
+      "dropout": 0.1,
+      "batch": 128,
+      "lr": 0.0003
+    },
+    "environment": {
+      "python": "3.12.16",
+      "system": "Windows",
+      "machine": "AMD64",
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.3.5",
+      "devices": [
+        "CPU"
+      ],
+      "intra_threads": 6,
+      "inter_threads": 1,
+      "determinism": true
+    },
+    "init_sha256": "6880f70d4747a80959b146269492ef9c3da30c5f634c5824a3dac0b09643df96",
+    "params": 181317,
+    "validation_signal_sha256": "3e937abedeeb9999b78fadda2bb39c9ece198cddf3992ceb192b59ba834bfd67",
+    "training_examples": 1920,
+    "valid_tokens_per_epoch": 7680,
+    "marks": [
+      180,
+      900,
+      3000
+    ]
+  }
+]

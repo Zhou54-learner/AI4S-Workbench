@@ -1,0 +1,8 @@
+{
+  "baseline": "449f44f209cb11f7fc6427e0e87ffdbcd057d2ed", "conditions": ["C0", "C1", "C2", "C3", "C4"],
+  "seeds": [17,29], "marks": [180,900,3000], "signal_seed": 606311,
+  "streams": {"train": 1, "val": 2, "val-long": 3},
+  "selection": "fixed endpoints, no early stopping or search; development rules only",
+  "benchmarks": {"primary":"free-running exact sequence on short and long validation", "speed":"first epoch with validation TF token accuracy >= 0.95 (not a sustained threshold)"},
+  "signal": {"C0":"no side branch", "C1":"current operation", "C2":"next operation cyclically within valid slots", "C3":"uniform random index derangement within valid slots, redrawn each training epoch", "C4":"independent uniform pseudo-operation ID, embedded in the same 64-dimensional codebook; refreshed each training epoch"}
+}

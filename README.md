@@ -27,6 +27,7 @@
 | 开展 Transformer 专题学习与论文解读 | [Attention Is All You Need 专题](learning/transformer/README.md)（2026-12-04 建立，待精读） |
 | 运行 Mini Transformer Lab | [快速启动](experiments/transformer/README.md) · [T0 梯度核验](experiments/transformer/T0.md) · [训练与成对测试](experiments/transformer/RESULTS.md) |
 | 查看 Transformer 多步推理诊断 | [预算、前缀与操作对齐的对照报告](experiments/transformer/phase2/REPORT.md) · [复验与学习索引](experiments/transformer/phase2/README.md) |
+| 查看操作对齐的受控验证与汇报用图 | [冻结干预与匹配重训](experiments/transformer/phase3/REPORT.md) · [三阶段实验逻辑与原论文模块](experiments/transformer/OVERVIEW.md) |
 | 阅读理论笔记与手写推导 | [神经网络基础](learning/foundations/neural-network-basics.md) |
 | 使用 Codex / Agent 共同维护 | [AGENTS.md](AGENTS.md) |
 

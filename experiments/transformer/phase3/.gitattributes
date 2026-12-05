@@ -1,0 +1,2 @@
+# Original evidence bytes remain identical after a Windows/Linux checkout.
+results/** -text whitespace=trailing-space,cr-at-eol

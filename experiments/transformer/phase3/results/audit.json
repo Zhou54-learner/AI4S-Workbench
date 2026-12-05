@@ -1,0 +1,8 @@
+{
+  "raw_prediction_rows": 64768,
+  "validation_episodes": 704,
+  "rule_count": 32,
+  "verified_phase2_replays": 4,
+  "verified_evaluation_signal_hashes": 92,
+  "matched_checkpoint_validation_logs": 30
+}
