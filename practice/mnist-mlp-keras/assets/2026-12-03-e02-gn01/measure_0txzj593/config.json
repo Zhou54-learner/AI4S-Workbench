@@ -1,0 +1,56 @@
+{
+  "stage": "measure",
+  "dataset": "mnist",
+  "n": 54000,
+  "training_run": "train_shje6j8c",
+  "checkpoint": {
+    "dataset": "mnist",
+    "training": {
+      "epochs": 5,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "training_seed": 42,
+      "optimizer": "Adam",
+      "shuffle": true
+    },
+    "train_n": 54000,
+    "validation_n": 6000,
+    "epochs_completed": 5,
+    "optimizer_updates": 2110,
+    "initial_weights_sha256": "e4fc13e3d3463004c709a871dea8a255d74dfdaccbc72538455b2af38bfe9679",
+    "weights_sha256": "877921bd7601c5b03b63f6796bd4ac973632af464d6fefbefad89c6cfe1acffb",
+    "checkpoint_sha256": "8818a0d93f1f7862ba154d6606619ea11996fe0ceff88690266066ee85ea50e3"
+  },
+  "measurement": {
+    "batch_sizes": [
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "repeats": 100,
+    "sampling_seed": 20261203,
+    "reference_chunk_size": 1024,
+    "crosscheck_chunk_size": 997,
+    "reference_atol": 1e-07,
+    "reference_rtol": 1e-05,
+    "relative_norm_floor": 1e-12,
+    "save_draw_gradients": false,
+    "rng": "PCG64(SeedSequence([sampling_seed, batch_size]))",
+    "within_draw": "uniform without replacement",
+    "between_draws": "independent; overlap allowed",
+    "loss": "SparseCategoricalCrossentropy(from_logits=False, reduction='sum_over_batch_size')",
+    "aggregation_dtype": "float64",
+    "sample_sd_ddof": 1,
+    "percentile_method": "linear",
+    "index_space": "zero-based training positions; original MNIST ID = split['train'][position]"
+  },
+  "dataset_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "split_sha256_le_i32": {
+    "train": "f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5",
+    "validation": "cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67"
+  }
+}

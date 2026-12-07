@@ -1,0 +1,7 @@
+# Preserve original evidence bytes on all platforms.
+/measure_0txzj593/** -text -diff
+/train_shje6j8c/** -text -diff
+/analysis_0txzj593_viz01/report/** -text -diff
+/analysis_0txzj593_viz01/plot_measured.py -text -diff
+/analysis_0txzj593_viz01/README.md -text -diff
+/SHA256SUMS.txt text eol=lf

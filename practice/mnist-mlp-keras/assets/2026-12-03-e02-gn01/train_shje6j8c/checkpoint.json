@@ -1,0 +1,18 @@
+{
+  "dataset": "mnist",
+  "training": {
+    "epochs": 5,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "training_seed": 42,
+    "optimizer": "Adam",
+    "shuffle": true
+  },
+  "train_n": 54000,
+  "validation_n": 6000,
+  "epochs_completed": 5,
+  "optimizer_updates": 2110,
+  "initial_weights_sha256": "e4fc13e3d3463004c709a871dea8a255d74dfdaccbc72538455b2af38bfe9679",
+  "weights_sha256": "877921bd7601c5b03b63f6796bd4ac973632af464d6fefbefad89c6cfe1acffb",
+  "checkpoint_sha256": "8818a0d93f1f7862ba154d6606619ea11996fe0ceff88690266066ee85ea50e3"
+}

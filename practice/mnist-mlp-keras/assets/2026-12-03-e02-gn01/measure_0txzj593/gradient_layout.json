@@ -1,0 +1,59 @@
+[
+  {
+    "variable": "dense/kernel",
+    "shape": [
+      784,
+      128
+    ],
+    "dtype": "float32",
+    "start": 0,
+    "stop": 100352
+  },
+  {
+    "variable": "dense/bias",
+    "shape": [
+      128
+    ],
+    "dtype": "float32",
+    "start": 100352,
+    "stop": 100480
+  },
+  {
+    "variable": "dense_1/kernel",
+    "shape": [
+      128,
+      64
+    ],
+    "dtype": "float32",
+    "start": 100480,
+    "stop": 108672
+  },
+  {
+    "variable": "dense_1/bias",
+    "shape": [
+      64
+    ],
+    "dtype": "float32",
+    "start": 108672,
+    "stop": 108736
+  },
+  {
+    "variable": "dense_2/kernel",
+    "shape": [
+      64,
+      10
+    ],
+    "dtype": "float32",
+    "start": 108736,
+    "stop": 109376
+  },
+  {
+    "variable": "dense_2/bias",
+    "shape": [
+      10
+    ],
+    "dtype": "float32",
+    "start": 109376,
+    "stop": 109386
+  }
+]

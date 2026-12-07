@@ -1,0 +1,18 @@
+{
+  "stage": "train",
+  "dataset": "mnist",
+  "training": {
+    "epochs": 5,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "training_seed": 42,
+    "optimizer": "Adam",
+    "shuffle": true
+  },
+  "split_seed": 42,
+  "dataset_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "split_sha256_le_i32": {
+    "train": "f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5",
+    "validation": "cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67"
+  }
+}

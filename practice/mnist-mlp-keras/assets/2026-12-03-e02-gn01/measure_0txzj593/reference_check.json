@@ -1,0 +1,21 @@
+{
+  "n": 54000,
+  "partitions": [
+    {
+      "chunk_size": 1024,
+      "chunks": 53,
+      "last": 752
+    },
+    {
+      "chunk_size": 997,
+      "chunks": 55,
+      "last": 162
+    }
+  ],
+  "reference_norm": 0.16733200398172415,
+  "crosscheck_norm": 0.1673320053657967,
+  "difference_l2": 6.737594963600908e-09,
+  "tolerance_l2": 1.773320053657967e-06,
+  "passed": true,
+  "relative_defined": true
+}

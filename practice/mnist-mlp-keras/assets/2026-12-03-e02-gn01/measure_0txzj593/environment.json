@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-03T13:03:44.692536+00:00",
+  "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "tensorflow": "2.20.0",
+  "keras": "3.15.1",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "backend": "tensorflow",
+  "float_policy": "float32",
+  "devices": [
+    "/device:CPU:0"
+  ],
+  "flags": {
+    "TF_DETERMINISTIC_OPS": null,
+    "TF_ENABLE_ONEDNN_OPTS": null,
+    "CUDA_VISIBLE_DEVICES": null,
+    "TF_NUM_INTRAOP_THREADS": null,
+    "TF_NUM_INTEROP_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "PYTHONHASHSEED": null
+  },
+  "git_commit": "f57abdada6843196e8f519e6ecc49bda5d2cfe7d",
+  "source_sha256": {
+    "check_synthetic.py": "42c63ec88d99dfdfe39ab31633e6cb09256b74038e2000a581e63d454e71bd9f",
+    "gradient_noise.py": "5e6e329ec08bbb27f6ee4f40bc735f9cf9f4b7e4e494d9261b991ec9f1597621",
+    "gradients.py": "8a523e51c45bb2fe0c6aa1c99a1f4c9b0c2e0a5c99b58aaf302fa820c869033e",
+    "plots.py": "4cf8a53e51a3427e357af390c41bb449a90b20b9636854b5c7f3b8c1d2d7cc45"
+  }
+}
