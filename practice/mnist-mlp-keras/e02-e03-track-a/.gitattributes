@@ -1,0 +1,2 @@
+# Keep recorded source fingerprints stable across checkouts.
+*.py text eol=lf
