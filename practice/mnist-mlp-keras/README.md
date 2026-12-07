@@ -4,6 +4,8 @@
 
 **E02、E03 Track A（2026-12-07）**　正式矩阵已由本人运行，49 个标签对应 37 次训练。[13 页实测图册、完整分层诊断与数值复核](e02-e03-review/README.md) · [原参数、命令及工程核验](e02-e03-track-a/README.md)。
 
+**个人学习状态（12-07 确认）**　E02/E03 正式训练和 AI 辅助分析材料已完成，本人已阅读报告；大组会后先恢复自主分析，不直接跳至 E04。GN01 已有个人推演与初步自主分析。详见[学习日志及组会后接续](learning-log.md#大组会后自主学习接续本人明确要求)；[周报素材](learning-log.md#周报素材截至2026-12-07仅已开展的工作)单列已开展工作。
+
 **E02-GN01（2026-12-03 实测，12-07 归档）**　[原程序与操作说明](e02-gn01/README.md) · [原始记录、优化图册与核验](assets/2026-12-03-e02-gn01/README.md)。
 
 参考基准：正式项目 [experiments/mnist-mlp-keras](../../experiments/mnist-mlp-keras/README.md)，代码版本 [0211302](https://github.com/Zhou54-learner/AI4S-Workbench/tree/0211302c4c8534be44454a3a770c28ca5dd36a45/experiments/mnist-mlp-keras)。此版本对应正式独立测试阶段；此后的输出保护改动不改变这里的学习基准。理论记录见[神经网络基础](../../learning/foundations/neural-network-basics.md)。
