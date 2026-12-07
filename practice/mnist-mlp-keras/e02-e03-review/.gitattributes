@@ -1,0 +1,7 @@
+# Make hashes of analysis code and exported tables portable.
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.pdf binary
+*.png binary

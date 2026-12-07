@@ -1,0 +1,29 @@
+{
+  "population_n": 54000,
+  "fit": "unweighted OLS: ln(abs_RMSE) = intercept + slope * ln(B)",
+  "fit_sizes": [
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "zero_rmse_sizes": [],
+  "slope": -0.49573564027642397,
+  "intercept": 1.6738368737082563,
+  "anchor_batch": 16,
+  "anchor_rmse": 1.3841118006150677,
+  "reference_shapes": [
+    "1/sqrt(B)",
+    "sqrt((N-B)/(N-1))/sqrt(B)"
+  ],
+  "normalization": "each reference scaled to measured RMSE at smallest positive B<N",
+  "recalculated_slope": -0.4957356402764243,
+  "recalculated_intercept": 1.6738368737082596,
+  "log_space_r_squared": 0.9984576094910577,
+  "reference_epoch": 5,
+  "groups": 7,
+  "draws": 700
+}
