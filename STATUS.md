@@ -4,6 +4,10 @@
 
 > 本文件只反映**已经发生的事情**与**明确的下一步**。路线与方向见 [ROADMAP.md](ROADMAP.md)，实际实验结果以各实验目录记录为准。
 
+## 当前学习接续（2026-12-07｜Transformer）
+
+[真实学习日志](learning/transformer/learning-log.md) · [单头数学机制与矩阵追踪](learning/transformer/attention-mechanism.md) · [汇报叙事设计](learning/transformer/report-design.md)。已完成单头前向的手写尝试、Value路径部分独立推导及完整反向传播AI辅助讲解，明确局部梯度、共享参数和饱和问题；不将讲解视为全部独立复推验收。下一步 Multi-Head Attention，随后完整架构及论文证据，直接面向报告学习。三阶段AI工程已归档，暂时收束；交互演示及正式PPT未完成。原有MNIST学习状态保留，本次不核查或变更。
+
 ## 工程实测（2026-12-05｜Mini Transformer Lab 第三阶段）
 
 [操作对齐对照](experiments/transformer/phase3/REPORT.md) · [三阶段总览](experiments/transformer/OVERVIEW.md)。仅在开发规则上冻结干预并完成五条件、两种子匹配重训。短程错位冲突步骤中，冻结的对齐模型两种子均按额外输入作答（各 652/652）；从头在错位条件训练后，则均按真实操作作答（各 652/652，真实前缀）。同一架构在长程自由生成时，正确对齐训练为各 384/384，固定错位训练为 151/384、145/384。没有重新评价历史测试集与二期确认集；不是个人学习进度更新。

@@ -24,7 +24,7 @@
 | 查看首个实验及训练、测试结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
 | 查看 E01 学习率实验与双轨复现 | [标准报告](experiments/mnist-mlp-keras/e01/README.md) · [双轨对照](experiments/mnist-mlp-keras/e01/REPRODUCTION.md) · [自主证据](practice/mnist-mlp-keras/assets/2026-12-01-e01/README.md) |
 | 准备 E02-GN01 梯度噪声自主实验 | [参数、分步命令与人工数据自检](practice/mnist-mlp-keras/e02-gn01/README.md)（未运行正式 MNIST 测量） |
-| 开展 Transformer 专题学习与论文解读 | [Attention Is All You Need 专题](learning/transformer/README.md)（2026-12-04 建立，待精读） |
+| 开展 Transformer 专题学习与论文解读 | [Attention Is All You Need 专题](learning/transformer/README.md)（单头 Attention 已完成阶段讲解，接续 Multi-Head） |
 | 运行 Mini Transformer Lab | [快速启动](experiments/transformer/README.md) · [T0 梯度核验](experiments/transformer/T0.md) · [训练与成对测试](experiments/transformer/RESULTS.md) |
 | 查看 Transformer 多步推理诊断 | [预算、前缀与操作对齐的对照报告](experiments/transformer/phase2/REPORT.md) · [复验与学习索引](experiments/transformer/phase2/README.md) |
 | 查看操作对齐的受控验证与汇报用图 | [冻结干预与匹配重训](experiments/transformer/phase3/REPORT.md) · [三阶段实验逻辑与原论文模块](experiments/transformer/OVERVIEW.md) |
