@@ -1,6 +1,6 @@
 # Current Status
 
-最后更新：2026-12-07
+最后更新：2026-12-08
 
 > 本文件只反映**已经发生的事情**与**明确的下一步**。路线与方向见 [ROADMAP.md](ROADMAP.md)，实际实验结果以各实验目录记录为准。
 
@@ -21,9 +21,9 @@
 
 另已从本地既有 GN01 运行归档 [700 条原始抽样、优化图册、统计表及核验记录](practice/mnist-mlp-keras/assets/2026-12-03-e02-gn01/README.md)。测量发生于 12 月 3 日。本次核对原目录 31 份文件和 49 份归档副本，并从归档复画六页图册。
 
-## 当前学习接续（2026-12-07｜Transformer）
+## 当前学习接续（2026-12-08｜Transformer）
 
-[真实学习日志](learning/transformer/learning-log.md) · [单头数学机制与矩阵追踪](learning/transformer/attention-mechanism.md) · [汇报叙事设计](learning/transformer/report-design.md)。已完成单头前向的手写尝试、Value路径部分独立推导及完整反向传播AI辅助讲解，明确局部梯度、共享参数和饱和问题；不将讲解视为全部独立复推验收。下一步 Multi-Head Attention，随后完整架构及论文证据，直接面向报告学习。三阶段AI工程已归档，暂时收束；交互演示及正式PPT未完成。原有MNIST学习状态保留，本次不核查或变更。
+[真实学习日志](learning/transformer/learning-log.md) · [单头数学机制与矩阵追踪](learning/transformer/attention-mechanism.md) · [汇报历史构思](learning/transformer/report-design.md)。已完成原论文研究动机、单头/多头、位置编码、Encoder/Decoder、推理与训练对齐、端到端训练、理论与实验证据的一轮 AI 辅助学习及本人多轮定性问答。保留部分独立手推与工程证据的区别、未验收事项。本人已调整为原文问题驱动，数学任务仅在必要原理使用，推理和训练分开解释。归档后暂停具体汇报设计，等待本人进一步指令；正式 PPT、演示和试讲未开展。本次不改实验资产或 MLP 状态。
 
 ## 工程实测（2026-12-05｜Mini Transformer Lab 第三阶段）
 
