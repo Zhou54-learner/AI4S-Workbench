@@ -104,3 +104,5 @@
 - 已同步 [神经网络基础笔记](learning/foundations/neural-network-basics.md)，并归档学习者独立完成的反向传播手写推导原图。
 - `research/`、`projects/`、`resources/`：先保留为架构约定，等有真实内容时再建立目录。
 - 仓库按未来可能公开的标准管理，未经公开许可的材料不进入版本历史。
+
+2026-12-10：已补档07并完成[全场图件库v1](learning/transformer/report-2026-12-10/assets/figures/README.md)：61主讲、2备查、25故事、58尾声SVG（含56碎片），复用已有两版母图；原文真实图提取未实际执行（下载受限）。待本人审查，暂不制作PPT。
