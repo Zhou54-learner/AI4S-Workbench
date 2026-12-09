@@ -52,6 +52,8 @@
 
 Add & Norm：每个子层的输入与子层输出相加，然后逐位置沿特征做 LayerNorm（可学习 gamma,beta）；训练时原版子层输出 dropout。残差提供直接通路而非保证原信息不变；Norm 校准尺度而非使各分量相等、识别弱小重要信息或保证训练稳定。Encoder 层 U=LN(X+MHA(X)), X'=LN(U+FFN(U))（略 dropout）。重复6层，每轮重新计算关联而不是扩展访问范围（首层已全局）；后层输入是已加工的信息。
 
+**04.3确认版优先**：[04c-state-update-design.md](04c-state-update-design.md)。P14残差与尺度调整，P15从获得信息到利用信息，以条件性特征响应引出逐位置FFN及下一层读取加工后的特征；P16外部交互与内部加工交替，完整Encoder。接续05。
+
 ## 05 完整架构与推理（§3.1、§3.2.3）
 
 引入源系统 Encoder 和目标系统 Decoder；三类 attention 统一机制，仅 Q/K/V 来源和允许连接不同。Decoder 每层 Masked Self-Attention→Add&Norm→Cross-Attention→Add&Norm→FFN→Add&Norm。源 Encoder 完整计算一次，Z=X^(6) 供全部 Decoder 层读取；各层各头的投影参数独立。第1与6层对齐的展平图仅是视觉比较，非两侧逐层同步。
