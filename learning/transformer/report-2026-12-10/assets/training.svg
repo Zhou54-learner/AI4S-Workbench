@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1210" width="1120" height="1210" role="img"><title>Training — flattened Transformer information flow</title><desc>Original post-norm six-layer encoder and decoder; layers one and six expanded; final encoder memory supplies all decoder cross-attention. Conceptual archival diagram.</desc><defs><marker id="gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#64748b"/></marker><marker id="green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#00A087"/></marker><marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#E64B35"/></marker></defs><rect width="1120" height="1210" fill="white"/>
+<text x="560" y="28" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="24" font-weight="600" fill="#182b40">Training · 训练</text>
+<text x="245" y="57" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="21" font-weight="600" fill="#3C5488">Encoder</text>
+<text x="780" y="57" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="21" font-weight="600" fill="#00A087">Decoder</text>
+<rect x="630" y="70" width="300" height="42" rx="6" fill="#F39B7F" fill-opacity="0.08" stroke="#F39B7F" stroke-width="1.4" />
+<text x="780" y="88" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Reference target Y</text>
+<text x="780" y="104" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#F39B7F">你 给 我 的 … EOS</text>
+<path d="M780 112 V138" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<text x="792" y="130" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#64748b">Shift Right</text>
+<rect x="95" y="140" width="300" height="42" rx="6" fill="#3C5488" fill-opacity="0.08" stroke="#3C5488" stroke-width="1.4" />
+<text x="245" y="158" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Source Tokens</text>
+<text x="245" y="174" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#3C5488">完整源序列</text>
+<rect x="630" y="140" width="300" height="42" rx="6" fill="#00A087" fill-opacity="0.08" stroke="#00A087" stroke-width="1.4" />
+<text x="780" y="158" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Shifted Target</text>
+<text x="780" y="174" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">BOS 你 给 我 … 。</text>
+<path d="M245 182 V199" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="201" width="300" height="42" rx="6" fill="#F39B7F" fill-opacity="0.08" stroke="#F39B7F" stroke-width="1.4" />
+<text x="245" y="219" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Embedding × √d + PE</text>
+<text x="245" y="235" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#F39B7F">内容与位置</text>
+<path d="M245 243 V298" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<path d="M780 182 V199" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="201" width="300" height="42" rx="6" fill="#F39B7F" fill-opacity="0.08" stroke="#F39B7F" stroke-width="1.4" />
+<text x="780" y="219" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Embedding × √d + PE</text>
+<text x="780" y="235" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#F39B7F">内容与位置</text>
+<path d="M780 243 V298" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<text x="258" y="262" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#3C5488">X⁽⁰⁾ · n×d</text>
+<text x="793" y="262" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#00A087">D⁽⁰⁾ · T×d</text>
+<rect x="65" y="280" width="360" height="290" rx="6" fill="#3C5488" fill-opacity="0.02" stroke="#3C5488" stroke-width="1.4" />
+<rect x="600" y="280" width="360" height="290" rx="6" fill="#00A087" fill-opacity="0.02" stroke="#00A087" stroke-width="1.4" />
+<text x="74" y="294" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#3C5488">Layer 1</text>
+<text x="609" y="294" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#00A087">Layer 1</text>
+<rect x="95" y="300" width="300" height="44" rx="6" fill="#3C5488" fill-opacity="0.08" stroke="#3C5488" stroke-width="1.4" />
+<text x="245" y="318" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Multi-Head Self-Attention</text>
+<text x="245" y="334" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#3C5488">源系统全局交互</text>
+<path d="M245 344 V353" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="355" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="245" y="373" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M245 294 H79 V368 H94" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<rect x="630" y="300" width="300" height="44" rx="6" fill="#3C5488" fill-opacity="0.08" stroke="#3C5488" stroke-width="1.4" />
+<text x="780" y="318" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Masked Self-Attention</text>
+<text x="780" y="334" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#3C5488">因果受限交互</text>
+<path d="M780 344 V353" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="355" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="780" y="373" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M780 294 H614 V368 H629" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<path d="M245 382 V484" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<text x="257" y="415" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#3C5488">Uᴇ · n×d</text>
+<text x="257" y="435" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#64748b">上下文表征</text>
+<path d="M780 382 V391" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="393" width="300" height="44" rx="6" fill="#00A087" fill-opacity="0.08" stroke="#00A087" stroke-width="1.4" />
+<text x="780" y="411" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Multi-Head Cross-Attention</text>
+<text x="780" y="427" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">Q：目标状态 · K,V：源状态</text>
+<path d="M780 437 V446" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="448" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="780" y="466" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M780 387 H614 V461 H629" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<path d="M780 475 V484" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="486" width="300" height="44" rx="6" fill="#4DBBD5" fill-opacity="0.08" stroke="#4DBBD5" stroke-width="1.4" />
+<text x="245" y="504" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Feed Forward Network</text>
+<text x="245" y="520" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#4DBBD5">逐位置非线性加工</text>
+<path d="M245 530 V539" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="541" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="245" y="559" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M245 480 H79 V554 H94" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<rect x="630" y="486" width="300" height="44" rx="6" fill="#4DBBD5" fill-opacity="0.08" stroke="#4DBBD5" stroke-width="1.4" />
+<text x="780" y="504" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Feed Forward Network</text>
+<text x="780" y="520" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#4DBBD5">逐位置非线性加工</text>
+<path d="M780 530 V539" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="541" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="780" y="559" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M780 480 H614 V554 H629" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<path d="M530 415 H628" fill="none" stroke="#00A087" stroke-width="2.4" marker-end="url(#green)" />
+<text x="542" y="407" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">K,V</text>
+<path d="M245 568 V602" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="604" width="300" height="42" rx="6" fill="#3C5488" fill-opacity="0.08" stroke="#3C5488" stroke-width="1.4" />
+<text x="245" y="622" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Layer 2 ··· Layer 5</text>
+<text x="245" y="638" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#3C5488">同构 · 层间独立参数</text>
+<path d="M245 646 V700" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<path d="M780 568 V602" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="604" width="300" height="42" rx="6" fill="#00A087" fill-opacity="0.08" stroke="#00A087" stroke-width="1.4" />
+<text x="780" y="622" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Layer 2 ··· Layer 5</text>
+<text x="780" y="638" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">同构 · 层间独立参数</text>
+<path d="M780 646 V700" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<text x="257" y="588" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#3C5488">X⁽¹⁾</text>
+<text x="792" y="588" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#00A087">D⁽¹⁾</text>
+<text x="257" y="665" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#3C5488">X⁽⁵⁾</text>
+<text x="792" y="665" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#00A087">D⁽⁵⁾</text>
+<rect x="65" y="682" width="360" height="290" rx="6" fill="#3C5488" fill-opacity="0.02" stroke="#3C5488" stroke-width="1.4" />
+<rect x="600" y="682" width="360" height="290" rx="6" fill="#00A087" fill-opacity="0.02" stroke="#00A087" stroke-width="1.4" />
+<text x="74" y="696" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#3C5488">Layer 6</text>
+<text x="609" y="696" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#00A087">Layer 6</text>
+<rect x="95" y="702" width="300" height="44" rx="6" fill="#3C5488" fill-opacity="0.08" stroke="#3C5488" stroke-width="1.4" />
+<text x="245" y="720" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Multi-Head Self-Attention</text>
+<text x="245" y="736" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#3C5488">源系统全局交互</text>
+<path d="M245 746 V755" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="757" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="245" y="775" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M245 696 H79 V770 H94" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<rect x="630" y="702" width="300" height="44" rx="6" fill="#3C5488" fill-opacity="0.08" stroke="#3C5488" stroke-width="1.4" />
+<text x="780" y="720" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Masked Self-Attention</text>
+<text x="780" y="736" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#3C5488">因果受限交互</text>
+<path d="M780 746 V755" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="757" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="780" y="775" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M780 696 H614 V770 H629" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<path d="M245 784 V886" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<text x="257" y="817" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#3C5488">Uᴇ · n×d</text>
+<text x="257" y="837" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#64748b">上下文表征</text>
+<path d="M780 784 V793" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="795" width="300" height="44" rx="6" fill="#00A087" fill-opacity="0.08" stroke="#00A087" stroke-width="1.4" />
+<text x="780" y="813" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Multi-Head Cross-Attention</text>
+<text x="780" y="829" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">Q：目标状态 · K,V：源状态</text>
+<path d="M780 839 V848" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="850" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="780" y="868" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M780 789 H614 V863 H629" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<path d="M780 877 V886" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="888" width="300" height="44" rx="6" fill="#4DBBD5" fill-opacity="0.08" stroke="#4DBBD5" stroke-width="1.4" />
+<text x="245" y="906" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Feed Forward Network</text>
+<text x="245" y="922" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#4DBBD5">逐位置非线性加工</text>
+<path d="M245 932 V941" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="943" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="245" y="961" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M245 882 H79 V956 H94" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<rect x="630" y="888" width="300" height="44" rx="6" fill="#4DBBD5" fill-opacity="0.08" stroke="#4DBBD5" stroke-width="1.4" />
+<text x="780" y="906" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Feed Forward Network</text>
+<text x="780" y="922" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#4DBBD5">逐位置非线性加工</text>
+<path d="M780 932 V941" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="943" width="300" height="27" rx="6" fill="#64748b" fill-opacity="0.05" stroke="#64748b" stroke-width="1.4" />
+<text x="780" y="961" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#182b40">Add &amp; Norm</text>
+<path d="M780 882 H614 V956 H629" fill="none" stroke="#E64B35" stroke-width="1.3" marker-end="url(#red)" />
+<path d="M530 817 H628" fill="none" stroke="#00A087" stroke-width="2.4" marker-end="url(#green)" />
+<text x="542" y="809" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">K,V</text>
+<path d="M245 970 V984" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<path d="M780 970 V984" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="95" y="986" width="300" height="42" rx="6" fill="#3C5488" fill-opacity="0.08" stroke="#3C5488" stroke-width="1.4" />
+<text x="245" y="1004" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Z = X⁽⁶⁾</text>
+<text x="245" y="1020" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#3C5488">n×d · 最终源表征</text>
+<rect x="630" y="986" width="300" height="42" rx="6" fill="#00A087" fill-opacity="0.08" stroke="#00A087" stroke-width="1.4" />
+<text x="780" y="1004" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">D⁽⁶⁾</text>
+<text x="780" y="1020" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">T×d · 全部有效目标位置</text>
+<path d="M395 1007 H530 V415" fill="none" stroke="#00A087" stroke-width="2.6"  />
+<path d="M530 625 H628" fill="none" stroke="#00A087" stroke-width="2.2" marker-end="url(#green)" />
+<text x="542" y="615" text-anchor="start" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#00A087">各层 K,V</text>
+<circle cx="530" cy="415" r="4" fill="#00A087"/>
+<circle cx="530" cy="625" r="4" fill="#00A087"/>
+<circle cx="530" cy="817" r="4" fill="#00A087"/>
+<text x="518" y="793" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#00A087">Z</text>
+<path d="M780 1028 V1043" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="1045" width="300" height="42" rx="6" fill="#F39B7F" fill-opacity="0.08" stroke="#F39B7F" stroke-width="1.4" />
+<text x="780" y="1063" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Linear + Softmax</text>
+<text x="780" y="1079" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#F39B7F">T × N_vocab</text>
+<path d="M780 1087 V1100" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#gray)" />
+<rect x="630" y="1102" width="300" height="42" rx="6" fill="#E64B35" fill-opacity="0.08" stroke="#E64B35" stroke-width="1.4" />
+<text x="780" y="1120" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" font-weight="600" fill="#182b40">Loss · 所有有效行</text>
+<text x="780" y="1136" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="12" font-weight="400" fill="#E64B35">标准标签监督（含平滑）</text>
+<path d="M930 91 H1055 V1123 H932" fill="none" stroke="#00A087" stroke-width="2" marker-end="url(#green)" />
+<text x="1038" y="600" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#00A087">Labels</text>
+<path d="M630 1123 H480 V1007 H397" fill="none" stroke="#E64B35" stroke-width="2" marker-end="url(#red)" stroke-dasharray="5 4"/>
+<path d="M480 1123 V1007 H629" fill="none" stroke="#E64B35" stroke-width="2" marker-end="url(#red)" stroke-dasharray="5 4"/>
+<text x="245" y="1066" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="15" font-weight="400" fill="#E64B35">反向传播至 Encoder 与 Decoder</text>
+<text x="245" y="1089" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#64748b">Adam 更新可训练参数；下一批</text>
+<text x="780" y="1166" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#E64B35">不反馈预测 token</text>
+<text x="560" y="1198" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="13" font-weight="400" fill="#64748b">原版 Post-Norm · d=512 (Base) · 对齐仅为结构比较 · 省略 Dropout、Padding Mask 和头内部</text>
+</svg>
