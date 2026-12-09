@@ -56,11 +56,13 @@ Add & Norm：每个子层的输入与子层输出相加，然后逐位置沿特�
 
 ## 05 完整架构与推理（§3.1、§3.2.3）
 
+**05–06a确认版优先**：[推理与并行训练](05-06a-inference-parallel-training.md)。P17–20逐步预测、Cross、词表输出、时间演化；P21–24从已知正确前缀的并行需求引出Mask和右移，统一矩阵语义，再展示完整原图。下面旧提纲的Mask和Figure1时序以确认版为准。实际推理仍为因果Decoder。
+
 引入源系统 Encoder 和目标系统 Decoder；三类 attention 统一机制，仅 Q/K/V 来源和允许连接不同。Decoder 每层 Masked Self-Attention→Add&Norm→Cross-Attention→Add&Norm→FFN→Add&Norm。源 Encoder 完整计算一次，Z=X^(6) 供全部 Decoder 层读取；各层各头的投影参数独立。第1与6层对齐的展平图仅是视觉比较，非两侧逐层同步。
 
 使用推理版母图及逐步时间演化图。示例 The book that you gave me is interesting. → 你给我的那本书很有趣。教学分词 [你,给,我,的,那,本,书,很,有趣,。,EOS]。先 BOS，逐轮把选出的离散 token 追加再嵌入；一次六层计算只产生当前一步的下一 token。当前前缀长度 t，D^(6) 为 t×d；线性映射和词表 softmax 得 t×N_vocab；取末行分布预测下一 token（因为训练对齐，而非末行特殊规则）。之前位置对应已完成的预测任务。EOS 或长度上限停止；生成策略及 KV cache 可简述或省略（教学图按全前缀重算）。Encoder Z 固定。时间演化展示初始/中间/停止，明确新增的是离散 token 而不是高维向量。
 
-完整母图可在早期以淡化轮廓定位，随模块逐步补全；正式讲透推理后用原论文 Figure 1 对照，不把原图的 Outputs (shifted right) 当作推理已有答案。
+完整母图可在早期以淡化轮廓定位，随模块逐步补全；正式讲透推理及并行训练的Mask/右移后用原论文 Figure 1 对照，不把原图的 Outputs (shifted right) 当作推理已有答案。
 
 ## 06 训练：系统如何获得处理规律（§5）
 
