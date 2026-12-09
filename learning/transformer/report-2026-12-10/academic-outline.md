@@ -29,6 +29,8 @@
 
 ## 03 单头 Attention：从需求到数学实现（§3.2.1）
 
+**确认版优先**：[03-attention-design.md](03-attention-design.md)。P06具体任务相关性与方向性→P07用bank/canoe/river共同引出QKV→P08先Softmax需求后Scale随机累加直觉，实际执行先Scale→P09三位置人工数值算例及归位。T0真实实验留训练节。
+
 先定义接收方的信息需求 Q、来源可匹配特征 K、实际提供内容 V；同一状态通过独立可训练投影产生不同角色。Q=XW_Q,K=XW_K,V=XW_V；S=QKᵀ/√d_k；A=softmax_row(S+mask)；H=AV。解释缩放的方差假设（独立零均值单位方差时点积方差随 d_k 增长），softmax 过度饱和对梯度的影响，行是查询位置、列是候选来源。单头信息聚合和投影本身也有加工能力。
 
 必要时使用已有状态置换检索：原 T0 五行 [Aα→B,Aβ→A,Bα→A,Bβ→C,查询 Aα→?]，X 5×7、Q/K 5×2、V 5×3，查询行排除自身；原记录为未缩放版本，教学版若缩放或改 W_K 必须显式区分。先给出各环节结果和语义，再逐个来源矩阵追踪代表元素（取数、乘积、累加、归位），不逐项手算所有元素。使用 [数学笔记](../attention-mechanism.md) 和 [T0 原记录](../../../experiments/transformer/T0.md)，不新造实测数字。解释后归位到 Attention 模块。
