@@ -1,12 +1,12 @@
 # Current Status
 
-最后更新：2026-12-09
+最后更新：2026-12-10
 
 > 本文件只反映**已经发生的事情**与**明确的下一步**。路线与方向见 [ROADMAP.md](ROADMAP.md)，实际实验结果以各实验目录记录为准。
 
 ## 当前汇报准备（2026-12-09｜Transformer）
 
-本人已确认 [完整设计初稿 v1.0](learning/transformer/report-2026-12-10/README.md)：学术线先讲完整，重点多头消融与真实关联模式；独立图文《一个 Token 的旅程》含训练序曲、Encoder 与完整 Decoder 推理、全景终幕，最后回到两版展平母图。物理模型、显微镜变倍、SVG 母图重建、故事工作稿及后续视觉规划均归档。原文数据/图件待正式核验，故事语言与正式插画、PPT、试讲未定稿。本次不计新实验或个人独立验收。01 研究动机的三页问题驱动与连续视觉设计已由本人确认，[主讲设计](learning/transformer/report-2026-12-10/01-motivation-design.md)及[基础解释](learning/transformer/report-2026-12-10/01-motivation-notes.md)已整理；02 状态依赖耦合模型修订稿已确认并[归档](learning/transformer/report-2026-12-10/02-coupling-design.md)，03 单头 Attention 多轮修订已由本人确认，[讲解设计及基础解释](learning/transformer/report-2026-12-10/03-attention-design.md)已整理；04.1 Multi-Head Attention 已确认并[归档](learning/transformer/report-2026-12-10/04a-multi-head-design.md)，04.2 Positional Encoding 已确认并[归档](learning/transformer/report-2026-12-10/04b-positional-encoding-design.md)，04.3 状态更新与完整 Encoder 已确认并[归档](learning/transformer/report-2026-12-10/04c-state-update-design.md)，05–06a 推理与并行训练已确认并[归档](learning/transformer/report-2026-12-10/05-06a-inference-parallel-training.md)，全图语义验收规范已补充，接续 06b 损失与反向传播。40分钟是节奏参考非硬上限。MLP 接续不变。
+本人已确认 [完整设计初稿 v1.0](learning/transformer/report-2026-12-10/README.md)：学术线先讲完整，重点多头消融与真实关联模式；独立图文《一个 Token 的旅程》含训练序曲、Encoder 与完整 Decoder 推理、全景终幕，最后回到两版展平母图。物理模型、显微镜变倍、SVG 母图重建、故事工作稿及后续视觉规划均归档。原文数据/图件待正式核验，故事语言与正式插画、PPT、试讲未定稿。本次不计新实验或个人独立验收。01 研究动机的三页问题驱动与连续视觉设计已由本人确认，[主讲设计](learning/transformer/report-2026-12-10/01-motivation-design.md)及[基础解释](learning/transformer/report-2026-12-10/01-motivation-notes.md)已整理；02 状态依赖耦合模型修订稿已确认并[归档](learning/transformer/report-2026-12-10/02-coupling-design.md)，03 单头 Attention 多轮修订已由本人确认，[讲解设计及基础解释](learning/transformer/report-2026-12-10/03-attention-design.md)已整理；04.1 Multi-Head Attention 已确认并[归档](learning/transformer/report-2026-12-10/04a-multi-head-design.md)，04.2 Positional Encoding 已确认并[归档](learning/transformer/report-2026-12-10/04b-positional-encoding-design.md)，04.3 状态更新与完整 Encoder 已确认并[归档](learning/transformer/report-2026-12-10/04c-state-update-design.md)，05–06a 推理与并行训练已确认并[归档](learning/transformer/report-2026-12-10/05-06a-inference-parallel-training.md)，全图语义验收规范已补充，06b 信息操作规则学习已确认并[归档](learning/transformer/report-2026-12-10/06b-learning-rules-design.md)，接续 07 原论文证据。40分钟是节奏参考非硬上限。MLP 接续不变。
 
 ## MLP 学习接续（2026-12-07 本人确认）
 
