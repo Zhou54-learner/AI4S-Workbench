@@ -1,0 +1,134 @@
+[
+  {
+    "filename": "C01.webp",
+    "source_filename": "新世界工廠：模型學習之旅.webp",
+    "title": "一个刚刚诞生的世界",
+    "width": 1672,
+    "height": 941,
+    "bytes": 188376,
+    "sha256": "24dccacf0364667fbcac279a1cb6c35dde3f7be59424b52da5b9f9e0c3363514",
+    "review": "定稿。",
+    "status": "approved"
+  },
+  {
+    "filename": "C02.webp",
+    "source_filename": "序列模型訓練三步漫畫圖解.webp",
+    "title": "一场不能偷看答案的练习",
+    "width": 1672,
+    "height": 941,
+    "bytes": 196556,
+    "sha256": "81f9c4463fb8ab1013751b56b99563cdb345c61ad559f54d0c7dc5b0a7192d78",
+    "review": "选定原图；PPT阶段删除未来位置“上”下方指向Correct target的灰色箭头，补绘预测概率分布与正确监督标签共同进入Loss的关系。",
+    "status": "selected_pending_ppt_correction"
+  },
+  {
+    "filename": "C03.webp",
+    "source_filename": "梯度回傳與模型學習流程.webp",
+    "title": "一封沿来路返回的信",
+    "width": 1671,
+    "height": 941,
+    "bytes": 197024,
+    "sha256": "42b6514a28d9831a827c0492e640226810f8eef3c6fa180e1bb07f7b7f2516a3",
+    "review": "定稿。梯度路径为简化示意；损失曲线非实测。",
+    "status": "approved"
+  },
+  {
+    "filename": "C04.webp",
+    "source_filename": "銀行代幣的故事之旅.webp",
+    "title": "今天，我叫 bank",
+    "width": 1672,
+    "height": 941,
+    "bytes": 172518,
+    "sha256": "ce54631fed7a2a7862ffc8f945343418ab6d12dc922baf4347242b03ef072b16",
+    "review": "定稿。八个教学Token；初始状态[0.3, -0.6, 0.1, 0.8]。",
+    "status": "approved"
+  },
+  {
+    "filename": "C05.webp",
+    "source_filename": "多頭注意力的彩色漫畫教學.webp",
+    "title": "从不同角度认识伙伴",
+    "width": 1670,
+    "height": 941,
+    "bytes": 198454,
+    "sha256": "057df58b5cd74b268faaa246899a1d2fbfb9c1923e902412cd663231b2188a88",
+    "review": "选定原图；PPT阶段第3格和第4格统一每个Head为两个分量，去掉第4格两个Head的具体数值，保留拼接→输出投影→四分量Attention Output [0.7, 0.4, -0.5, 0.2]。总标题可改为 Getting to Know My Partners from Different Angles。",
+    "status": "selected_pending_ppt_correction"
+  },
+  {
+    "filename": "C06.webp",
+    "source_filename": "銀行角色的殘差與層正規化教學漫畫.webp",
+    "title": "我没有丢掉原来的自己",
+    "width": 1671,
+    "height": 941,
+    "bytes": 174766,
+    "sha256": "c3d68aae4e304208276afd93f62995b578ef7e2483bcd7eb176f17371990220d",
+    "review": "定稿。Residual [1.0, -0.2, -0.4, 1.0]；简化归一化输出[0.99, -0.84, -1.15, 0.99]（缩放1、偏移0、忽略epsilon）。",
+    "status": "approved"
+  },
+  {
+    "filename": "C07.webp",
+    "source_filename": "Transformer令牌的線索更新之旅.webp",
+    "title": "我开始自己思考",
+    "width": 1671,
+    "height": 941,
+    "bytes": 169448,
+    "sha256": "ccb24b4b5e1b95c7aa3ea155be445e6d161954b9fc717456a2dd6fde325e1be2",
+    "review": "定稿。FFN接收第一次Add & Norm后的状态；线索仅为教学示意。",
+    "status": "approved"
+  },
+  {
+    "filename": "C08.webp",
+    "source_filename": "變形器編碼器漫畫教學.webp",
+    "title": "我们成为了彼此的一部分",
+    "width": 1671,
+    "height": 941,
+    "bytes": 202452,
+    "sha256": "bf1d2da5d457f87499d5044ad3523e59cbda7a8bbd3790ed7ed1bd0abbf5bc1d",
+    "review": "选定原图；PPT阶段重绘第2格，六层各有八个位置，每位置四个教学分量，维度固定；状态随层变化，颜色顺序固定。输入从左至右 The / canoe / reached / the / bank / of / the / river。保留其他分格。",
+    "status": "selected_pending_ppt_correction"
+  },
+  {
+    "filename": "C09.webp",
+    "source_filename": "跨注意力：資訊流向新世界.webp",
+    "title": "世界的另一端",
+    "width": 1672,
+    "height": 941,
+    "bytes": 196608,
+    "sha256": "d7e4e06f36db34ef42100b3fa5199f17eb73860aa61d59c455018aa30f186049",
+    "review": "选定原图；第2格改为 Masked Self-Attention + Add & Norm；第3格修正 river 的 K 必须进入 QK 匹配装置；第4格明确权重作用于 V，聚合结果标 Cross-Attention Output (for state update)，不暗示已完成残差更新。",
+    "status": "selected_pending_ppt_correction"
+  },
+  {
+    "filename": "C10.webp",
+    "source_filename": "解碼器的第一位新夥伴「獨木舟」.webp",
+    "title": "第一个新成员诞生",
+    "width": 1672,
+    "height": 941,
+    "bytes": 214448,
+    "sha256": "db7990c8b9d3bb8f9bef09e9a53dc2a241c9658adb8e00fca3410c2419990f7b",
+    "review": "选定原图；第3格重绘为 Final state → Vocabulary projection → Logits → Softmax → Probabilities → Next-token selection → 独木舟；第2格补 Layer 1 到 Layer 6 的目标状态逐层连接。第1格为承接/回顾 C09 同一层 Cross-Attention，不额外执行一次。",
+    "status": "selected_pending_ppt_correction"
+  },
+  {
+    "filename": "C11.webp",
+    "source_filename": "變形金剛解碼器：因果注意力的故事成長.webp",
+    "title": "新世界也有了自己的伙伴",
+    "width": 1670,
+    "height": 941,
+    "bytes": 210608,
+    "sha256": "9f0067e4570b3baa5ec43a548c02c73c3b956c869ff9b226d8f38e3a5929b83e",
+    "review": "选定原图；第2格将每个 Head 输出统一为两个分量；第3格补矩阵行=接收位置、列=信息来源位置；第4格建议高亮每轮末位置。预测前缀及结果已正确。",
+    "status": "selected_pending_ppt_correction"
+  },
+  {
+    "filename": "C12.webp",
+    "source_filename": "解碼故事：句點與句尾的歡樂慶典.webp",
+    "title": "原来不是我一个人的故事",
+    "width": 1670,
+    "height": 942,
+    "bytes": 174124,
+    "sha256": "01e4037832aedb7185f718a0382eb9b97bcad828708ae84bb459618784acf224",
+    "review": "定稿。句号之后独立预测 EOS；最终可读译文不包含 BOS/EOS。故事书插图仅象征译文含义。",
+    "status": "approved"
+  }
+]
