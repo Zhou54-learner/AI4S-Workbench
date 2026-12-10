@@ -106,3 +106,6 @@
 - 仓库按未来可能公开的标准管理，未经公开许可的材料不进入版本历史。
 
 2026-12-10：已补档07并完成[全场图件库v1](learning/transformer/report-2026-12-10/assets/figures/README.md)：61主讲、2备查、25故事、58尾声SVG（含56碎片），复用已有两版母图；原文真实图提取未实际执行（下载受限）。待本人审查，暂不制作PPT。
+
+
+2026-12-10：正式故事漫画采用12页组织，C01/C03定稿、C02选定原图待PPT局部修正。[验收说明及原图校验清单](learning/transformer/report-2026-12-10/assets/figures/comics/README.md)已归档；原始WebP待本地补传，下一段C04–C08。
