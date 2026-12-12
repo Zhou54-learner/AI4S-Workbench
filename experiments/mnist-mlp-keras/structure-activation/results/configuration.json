@@ -1,0 +1,421 @@
+{
+  "settings": {
+    "seed": 42,
+    "split_seed": 42,
+    "epochs": 10,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "validation_batch_size": 512,
+    "probe_seed": 20261207,
+    "probe_size": 256,
+    "shuffle": "NumPy default_rng(seed), one permutation per epoch",
+    "kernel": "GlorotUniform",
+    "bias": "zeros",
+    "optimizer": "Adam",
+    "output": "softmax",
+    "loss": "sparse_categorical_crossentropy",
+    "leaky_relu_negative_slope": 0.01,
+    "gelu_approximate": false,
+    "jit_compile": false
+  },
+  "cases": [
+    {
+      "group": "E03-04",
+      "label": "D1",
+      "hidden": [
+        138
+      ],
+      "activation": "relu",
+      "parameters": 109720
+    },
+    {
+      "group": "E03-04",
+      "label": "D2",
+      "hidden": [
+        119,
+        119
+      ],
+      "activation": "relu",
+      "parameters": 108895
+    },
+    {
+      "group": "E03-04",
+      "label": "D3",
+      "hidden": [
+        108,
+        108,
+        108
+      ],
+      "activation": "relu",
+      "parameters": 109414
+    },
+    {
+      "group": "E03-04",
+      "label": "D4",
+      "hidden": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "activation": "relu",
+      "parameters": 109810
+    },
+    {
+      "group": "E03-04",
+      "label": "D6",
+      "hidden": [
+        88,
+        88,
+        88,
+        88,
+        88,
+        88
+      ],
+      "activation": "relu",
+      "parameters": 109130
+    },
+    {
+      "group": "E03-04",
+      "label": "D8",
+      "hidden": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "activation": "relu",
+      "parameters": 108970
+    },
+    {
+      "group": "E03-04",
+      "label": "baseline",
+      "hidden": [
+        128,
+        64
+      ],
+      "activation": "relu",
+      "parameters": 109386
+    },
+    {
+      "group": "E04-01",
+      "label": "D2-linear",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "linear",
+      "parameters": 118282
+    },
+    {
+      "group": "E04-01",
+      "label": "D2-sigmoid",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "sigmoid",
+      "parameters": 118282
+    },
+    {
+      "group": "E04-01",
+      "label": "D2-tanh",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "tanh",
+      "parameters": 118282
+    },
+    {
+      "group": "E04-01",
+      "label": "D2-relu",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "relu",
+      "parameters": 118282
+    },
+    {
+      "group": "E04-01",
+      "label": "D2-leaky_relu",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "leaky_relu",
+      "parameters": 118282
+    },
+    {
+      "group": "E04-01",
+      "label": "D2-gelu",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "gelu",
+      "parameters": 118282
+    },
+    {
+      "group": "E04-01",
+      "label": "D4-linear",
+      "hidden": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "linear",
+      "parameters": 151306
+    },
+    {
+      "group": "E04-01",
+      "label": "D4-sigmoid",
+      "hidden": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "sigmoid",
+      "parameters": 151306
+    },
+    {
+      "group": "E04-01",
+      "label": "D4-tanh",
+      "hidden": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "tanh",
+      "parameters": 151306
+    },
+    {
+      "group": "E04-01",
+      "label": "D4-relu",
+      "hidden": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "relu",
+      "parameters": 151306
+    },
+    {
+      "group": "E04-01",
+      "label": "D4-leaky_relu",
+      "hidden": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "leaky_relu",
+      "parameters": 151306
+    },
+    {
+      "group": "E04-01",
+      "label": "D4-gelu",
+      "hidden": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "gelu",
+      "parameters": 151306
+    },
+    {
+      "group": "E04-01",
+      "label": "D8-linear",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "linear",
+      "parameters": 217354
+    },
+    {
+      "group": "E04-01",
+      "label": "D8-sigmoid",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "sigmoid",
+      "parameters": 217354
+    },
+    {
+      "group": "E04-01",
+      "label": "D8-tanh",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "tanh",
+      "parameters": 217354
+    },
+    {
+      "group": "E04-01",
+      "label": "D8-relu",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "relu",
+      "parameters": 217354
+    },
+    {
+      "group": "E04-01",
+      "label": "D8-leaky_relu",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "leaky_relu",
+      "parameters": 217354
+    },
+    {
+      "group": "E04-01",
+      "label": "D8-gelu",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "gelu",
+      "parameters": 217354
+    }
+  ],
+  "data": {
+    "dataset": "MNIST",
+    "dataset_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+    "split_seed": 42,
+    "train_ids_sha256": "f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5",
+    "validation_ids_sha256": "cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67",
+    "train_n": 54000,
+    "validation_n": 6000
+  },
+  "environment": {
+    "python": "3.12.16",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "cpu_count": 24,
+    "numpy": "2.3.5",
+    "keras": "3.15.1",
+    "tensorflow": "2.20.0",
+    "matplotlib": "3.10.8",
+    "backend": "tensorflow",
+    "float_policy": "float32",
+    "devices": [
+      {
+        "type": "CPU",
+        "name": "/physical_device:CPU:0",
+        "details": {}
+      }
+    ],
+    "flags": {
+      "TF_DETERMINISTIC_OPS": null,
+      "TF_ENABLE_ONEDNN_OPTS": null,
+      "CUDA_VISIBLE_DEVICES": null,
+      "TF_NUM_INTRAOP_THREADS": null,
+      "TF_NUM_INTEROP_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "PYTHONHASHSEED": null
+    },
+    "legacy_source_sha256": {
+      "config.py": "1b8767ec9f69bccec6e017bb743d57437f8828cb4dd80962e1d46e8b604369a7",
+      "records.py": "8d46fea789f1450e6485cb138a406b38edbd0fa05259dd26457a89457a078a2f",
+      "train.py": "a8314e58ae2abe9036ffc83ac24075cc897754ad27a374c468ba9e5468c3be48",
+      "run.py": "7d810b6c7f7d01bdb60bd30c30d399746bf96d7eab4fb693185c25246ccd1ab9",
+      "settings.py": "b9e91210d79a648ff7ffd4e01aca839daaafffa4b90ca836a70d23476a17daba"
+    },
+    "source_sha256": {
+      "protocol.py": "d43a56aa3d343c69f5c65b163062752d2265e1676f17494cd29e3b2815c60f5f",
+      "engine.py": "4d585168ac943f2db288e861e920eefd30a74d938702e216d3f6ae77a727fe31",
+      "run_matrix.py": "cd84fa0ca8ff822e0ebe499cd8c4b83e73cb0b36c5032d89a6767000766445b0",
+      "selfcheck.py": "97da56bd4c7fe84741bfef42d116160abd3ba7eadeaf579f096febebd3bc3b7a"
+    }
+  },
+  "base_commit": "c6135a437fa868c5407bb6033ab51b1c8b892297",
+  "effective_optimizer": {
+    "module": "keras.optimizers",
+    "class_name": "Adam",
+    "config": {
+      "name": "adam",
+      "learning_rate": 0.0010000000474974513,
+      "weight_decay": null,
+      "clipnorm": null,
+      "global_clipnorm": null,
+      "clipvalue": null,
+      "use_ema": false,
+      "ema_momentum": 0.99,
+      "ema_overwrite_frequency": null,
+      "loss_scale_factor": null,
+      "gradient_accumulation_steps": null,
+      "beta_1": 0.9,
+      "beta_2": 0.999,
+      "epsilon": 1e-07,
+      "amsgrad": false
+    },
+    "registered_name": null
+  },
+  "ordered_train_ids_sha256_by_epoch": [
+    "84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694",
+    "266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a",
+    "3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712",
+    "f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46",
+    "bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea",
+    "07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e",
+    "8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2",
+    "a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854",
+    "f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f",
+    "6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479"
+  ],
+  "probe_ids_file_sha256": "f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e",
+  "probe_ids_bytes_sha256": "2a98f37b1a93345a9d0a51468a34b9ecbb3f077aa41562180142ccd296abfcea"
+}

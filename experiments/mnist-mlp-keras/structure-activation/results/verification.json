@@ -1,0 +1,105 @@
+{
+  "state": "passed",
+  "started_utc": "2026-12-12T00:10:05.621771+00:00",
+  "finished_utc": "2026-12-12T00:14:33.104947+00:00",
+  "session": "matrix_z5ftkc2v",
+  "session_seal_sha256": "7757e1b4c441fecbf0ecb37784ba8c3590b5fde92d58a4473675b9037793854f",
+  "counts": {
+    "zero_gradient_values": 0,
+    "positive_gradient_values_le_1e-12": 0,
+    "per_sample_rows": 1500000,
+    "E03-04_diagnostic_rows": 286,
+    "probe_states": 275,
+    "E03-04_runs": 7,
+    "E03-04_validation_nodes": 70,
+    "E03-04_updates": 29540,
+    "processed_training_samples": 13500000,
+    "checkpoint_states": 75,
+    "E04-01_diagnostic_rows": 924,
+    "E04-01_runs": 18,
+    "E04-01_validation_nodes": 180,
+    "E04-01_updates": 75960
+  },
+  "reconstruction": {
+    "per_sample_ce_max_abs": 1.1891478912673392e-06,
+    "mean_saved_ce_vs_logged_max_abs": 3.3547481015361313e-08,
+    "probe_summary_max_abs": 1.734723475976807e-18,
+    "checkpoint_prediction_max_abs": 0.0
+  },
+  "cross_batch": {
+    "history_pairs": 40,
+    "layer_pairs": 160,
+    "validation_max_abs_delta": {
+      "val_loss": 0.0,
+      "val_accuracy": 0.0
+    },
+    "diagnostic_max_abs_delta": {
+      "gradient_rms": 4.336808689942018e-19,
+      "kernel_rms": 0.0,
+      "bias_rms": 0.0,
+      "relu_zero_fraction": 0.0
+    },
+    "protocol_fields_different": [
+      "probe_epochs",
+      "probe_fields",
+      "validation_storage"
+    ]
+  },
+  "failures": [],
+  "selfcheck": {
+    "state": "passed",
+    "environment_sha256": "468590cb2186cf645a00c0a7d0074ac60bb60f4629505e4fed0c89f8738112c3",
+    "synthetic_samples": {
+      "train": 17,
+      "validation": 9,
+      "probe": 6
+    },
+    "optimizer_steps_per_case": 3,
+    "hidden": [
+      7,
+      4
+    ],
+    "numpy_max_absolute_error": {
+      "linear": 5.261248148258346e-07,
+      "sigmoid": 3.970426143973249e-07,
+      "tanh": 4.974748764041692e-07,
+      "relu": 3.970426143973249e-07,
+      "leaky_relu": 3.970426143973249e-07,
+      "gelu": 3.970426143973249e-07
+    },
+    "common_initial_sha256": "d0b28796ec7da23a6206f550bf9f64c3c51bc3522650cc6fc99e09b145eda305",
+    "checks": [
+      "six analytic forward/chain rule checks in float64 including all gradient shapes and coordinate RMS",
+      "same-path probe probabilities and before/after model/Adam state",
+      "six serialized/reloaded final models, optimizer steps, prediction and per-sample reconstruction",
+      "two probe nodes and one validation node per case; independent local directories and integrity seals"
+    ]
+  },
+  "init_sha256_by_depth": {
+    "2": "0af2a38ced103ab21736b6f801820bc14e2ebbdd1555c91f7189d6e75261f68a",
+    "4": "8bab2d6adf513831842ca44d9cd2395e33ef2b083995c56ee6208cf9f1d6c983",
+    "8": "a617d939bdf66ed80a0f571f256120a1634863a11c23e621b5050a7eb2d6f7f9"
+  },
+  "archive_inputs_sha256": {
+    "tables/label_sources.csv": "15f9a2c3967e4e158bd10d3395f8afef6f3f8df3329e4ced31ff9973d30864ea",
+    "tables/history_unique.csv": "9b59c7a44568c7da186b93ff0ccd9c92fc9f1796c87bfb7c5514c9464d8919fc",
+    "tables/diagnostics_layers.csv": "d53c261211b7f7f1057f4bb79833f665be0b2b9870febc3957c576e417378990",
+    "tables/validation_nodes_49.csv": "7f393e184f59705ba537b4c2a23f1f772c858fd6355d50a0b502259c202519f0",
+    "input_sha256.csv": "04c4f536d5a3be654ac4d0cb1264d996d87fabd0810f3380a675ed53d85725eb",
+    "track_a_atlas.pdf": "a0edb4d4d92967d5e29d49c470f909311304c38e810c9c06e77515ef6d2261a9"
+  },
+  "audited_files_sha256": {
+    "configuration.json": "1d6124b2f21b5208f61814e673dd25c1d3502640faffaaa552e322bfe66e82c5",
+    "tables/activation_vs_relu.csv": "6e1a3fdde77d72e4a92c984af5e797adf953d324a6a66350179684c5ed1c6329",
+    "tables/constraints.csv": "2811bd409f896a88c19a766099a5f42bfc1fc37114fefb95c98de4e6c781c920",
+    "tables/diagnostics_layers.csv": "8807673f6fa8558b04cdb2b8726046a44d0bef012864f5964dc36227342ba26d",
+    "tables/history.csv": "2187adc8f5fdd61f6f4f6d5b7ec04fcf9e30758baf99e2738a1e035ab07b1ba9",
+    "tables/probe_states.csv": "a24cab5238d2c07100354bada28f1597b313db3174b77622880683abd1c48c90",
+    "tables/rerun_diagnostics.csv": "ca32980a3bf7b8c4fdd04b8627e116d96e1a8dbcf28574bad58d97cf00977e54",
+    "tables/rerun_history.csv": "d6e730624cb98b1e65e81d5b00909d8f0043fa86fbfbb6f642a4fcf7241f5521",
+    "tables/rerun_protocol.csv": "3db3f0ca084c3e231e689eecd3b115da6cb66d87c6ed7322ade53e2361700390",
+    "tables/rerun_sources.csv": "f6abbe745bd42a1a9752b6f215206e8ba4fe470d1ac8e4d976d018750fba3564",
+    "tables/run_sources.csv": "7168ecc1235a4881ee6052abf0aff5cfa5026eacfe9fb86c6e07c65c312039cc",
+    "tables/summary.csv": "17131392c4ae1436f0ff4c638d5103cd40ad4d2809fdae20ab639c747aa744cd"
+  }
+}

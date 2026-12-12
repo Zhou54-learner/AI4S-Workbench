@@ -24,6 +24,7 @@
 | 查看首个实验及训练、测试结果 | [Keras + MNIST MLP](experiments/mnist-mlp-keras/README.md) |
 | 查看 E01 学习率实验与双轨复现 | [标准报告](experiments/mnist-mlp-keras/e01/README.md) · [双轨对照](experiments/mnist-mlp-keras/e01/REPRODUCTION.md) · [自主证据](practice/mnist-mlp-keras/assets/2026-12-01-e01/README.md) |
 | 查看 E02、E03 Track A 实测结果 | [13 页图册、分层诊断与数值复核](practice/mnist-mlp-keras/e02-e03-review/README.md) · [原实验操作入口](practice/mnist-mlp-keras/e02-e03-track-a/README.md)（49 个标签，37 次独立训练） |
+| 查看 E03-04、E04-01 的结构与激活补充实验 | [13 页联读图册、25 次训练与分层数据](experiments/mnist-mlp-keras/structure-activation/README.md)（本地 Codex 已执行，个人自主分析待开展） |
 | 查阅 E02-GN01 梯度噪声自主实验 | [实验程序](practice/mnist-mlp-keras/e02-gn01/README.md) · [700 条原始记录、优化图册与数值核验](practice/mnist-mlp-keras/assets/2026-12-03-e02-gn01/README.md) |
 | 开展 Transformer 专题学习与论文解读 | [Attention Is All You Need 专题](learning/transformer/README.md)（一轮学习完成，[当前汇报设计初稿](learning/transformer/report-2026-12-10/README.md)；接续逐节设计） |
 | 运行 Mini Transformer Lab | [快速启动](experiments/transformer/README.md) · [T0 梯度核验](experiments/transformer/T0.md) · [训练与成对测试](experiments/transformer/RESULTS.md) |

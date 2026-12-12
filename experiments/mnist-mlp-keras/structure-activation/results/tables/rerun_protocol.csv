@@ -1,0 +1,137 @@
+case,historical_label,historical_source,field,old_value,new_value,comparison
+E03-04/baseline,E03-03/baseline,E02-01/B128,dataset_sha256,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,train_ids_sha256,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,validation_ids_sha256,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,split_seed,42,42,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,train_n,54000,54000,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,validation_n,6000,6000,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,probe_ids_file_sha256,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,python,3.12.16,3.12.16,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,os,Windows-11-10.0.26300-SP0,Windows-11-10.0.26300-SP0,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,machine,AMD64,AMD64,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,processor,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel","Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,cpu_count,24,24,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,numpy,2.3.5,2.3.5,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,keras,3.15.1,3.15.1,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,tensorflow,2.20.0,2.20.0,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,matplotlib,3.10.8,3.10.8,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,backend,tensorflow,tensorflow,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,float_policy,float32,float32,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,devices,"[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]","[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]",equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,flags,"{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}","{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}",equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,initial_weights_sha256,e4fc13e3d3463004c709a871dea8a255d74dfdaccbc72538455b2af38bfe9679,e4fc13e3d3463004c709a871dea8a255d74dfdaccbc72538455b2af38bfe9679,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,optimizer,"{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}","{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}",equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,ten_ordered_train_id_hashes,"['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']","['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']",equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,probe_epochs,E1-E10,E0-E10,different
+E03-04/baseline,E03-03/baseline,E02-01/B128,probe_fields,parameter gradients and ReLU zeros,"z/h moments, dz/dh and parameter gradients, ReLU zeros",different
+E03-04/baseline,E03-03/baseline,E02-01/B128,validation_storage,batch aggregates,batch aggregates plus per-sample outputs and logits,different
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_seed,42,42,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_hidden,"[128, 64]","[128, 64]",equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_optimizer,Adam,Adam,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_hidden_activation,relu,relu,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_output_activation,softmax,softmax,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_probe_seed,20261207,20261207,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_probe_size,256,256,equal
+E03-04/baseline,E03-03/baseline,E02-01/B128,protocol_validation_batch_size,512,512,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,dataset_sha256,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,train_ids_sha256,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,validation_ids_sha256,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,split_seed,42,42,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,train_n,54000,54000,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,validation_n,6000,6000,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,probe_ids_file_sha256,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,python,3.12.16,3.12.16,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,os,Windows-11-10.0.26300-SP0,Windows-11-10.0.26300-SP0,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,machine,AMD64,AMD64,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,processor,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel","Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,cpu_count,24,24,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,numpy,2.3.5,2.3.5,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,keras,3.15.1,3.15.1,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,tensorflow,2.20.0,2.20.0,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,matplotlib,3.10.8,3.10.8,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,backend,tensorflow,tensorflow,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,float_policy,float32,float32,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,devices,"[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]","[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]",equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,flags,"{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}","{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}",equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,initial_weights_sha256,0af2a38ced103ab21736b6f801820bc14e2ebbdd1555c91f7189d6e75261f68a,0af2a38ced103ab21736b6f801820bc14e2ebbdd1555c91f7189d6e75261f68a,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,optimizer,"{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}","{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}",equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,ten_ordered_train_id_hashes,"['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']","['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']",equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,probe_epochs,E1-E10,E0-E10,different
+E04-01/D2-relu,E03-02/D2,E03-01/W128,probe_fields,parameter gradients and ReLU zeros,"z/h moments, dz/dh and parameter gradients, ReLU zeros",different
+E04-01/D2-relu,E03-02/D2,E03-01/W128,validation_storage,batch aggregates,batch aggregates plus per-sample outputs and logits,different
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_seed,42,42,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_hidden,"[128, 128]","[128, 128]",equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_optimizer,Adam,Adam,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_hidden_activation,relu,relu,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_output_activation,softmax,softmax,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_probe_seed,20261207,20261207,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_probe_size,256,256,equal
+E04-01/D2-relu,E03-02/D2,E03-01/W128,protocol_validation_batch_size,512,512,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,dataset_sha256,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,train_ids_sha256,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,validation_ids_sha256,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,split_seed,42,42,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,train_n,54000,54000,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,validation_n,6000,6000,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,probe_ids_file_sha256,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,python,3.12.16,3.12.16,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,os,Windows-11-10.0.26300-SP0,Windows-11-10.0.26300-SP0,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,machine,AMD64,AMD64,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,processor,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel","Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,cpu_count,24,24,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,numpy,2.3.5,2.3.5,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,keras,3.15.1,3.15.1,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,tensorflow,2.20.0,2.20.0,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,matplotlib,3.10.8,3.10.8,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,backend,tensorflow,tensorflow,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,float_policy,float32,float32,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,devices,"[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]","[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]",equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,flags,"{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}","{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}",equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,initial_weights_sha256,8bab2d6adf513831842ca44d9cd2395e33ef2b083995c56ee6208cf9f1d6c983,8bab2d6adf513831842ca44d9cd2395e33ef2b083995c56ee6208cf9f1d6c983,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,optimizer,"{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}","{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}",equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,ten_ordered_train_id_hashes,"['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']","['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']",equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,probe_epochs,E1-E10,E0-E10,different
+E04-01/D4-relu,E03-02/D4,E03-02/D4,probe_fields,parameter gradients and ReLU zeros,"z/h moments, dz/dh and parameter gradients, ReLU zeros",different
+E04-01/D4-relu,E03-02/D4,E03-02/D4,validation_storage,batch aggregates,batch aggregates plus per-sample outputs and logits,different
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_seed,42,42,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_hidden,"[128, 128, 128, 128]","[128, 128, 128, 128]",equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_optimizer,Adam,Adam,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_hidden_activation,relu,relu,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_output_activation,softmax,softmax,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_probe_seed,20261207,20261207,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_probe_size,256,256,equal
+E04-01/D4-relu,E03-02/D4,E03-02/D4,protocol_validation_batch_size,512,512,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,dataset_sha256,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,train_ids_sha256,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,validation_ids_sha256,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,split_seed,42,42,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,train_n,54000,54000,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,validation_n,6000,6000,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,probe_ids_file_sha256,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,python,3.12.16,3.12.16,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,os,Windows-11-10.0.26300-SP0,Windows-11-10.0.26300-SP0,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,machine,AMD64,AMD64,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,processor,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel","Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,cpu_count,24,24,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,numpy,2.3.5,2.3.5,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,keras,3.15.1,3.15.1,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,tensorflow,2.20.0,2.20.0,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,matplotlib,3.10.8,3.10.8,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,backend,tensorflow,tensorflow,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,float_policy,float32,float32,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,devices,"[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]","[{'type': 'CPU', 'name': '/physical_device:CPU:0', 'details': {}}]",equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,flags,"{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}","{'TF_DETERMINISTIC_OPS': None, 'TF_ENABLE_ONEDNN_OPTS': None, 'CUDA_VISIBLE_DEVICES': None, 'TF_NUM_INTRAOP_THREADS': None, 'TF_NUM_INTEROP_THREADS': None, 'OMP_NUM_THREADS': None, 'PYTHONHASHSEED': None}",equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,initial_weights_sha256,a617d939bdf66ed80a0f571f256120a1634863a11c23e621b5050a7eb2d6f7f9,a617d939bdf66ed80a0f571f256120a1634863a11c23e621b5050a7eb2d6f7f9,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,optimizer,"{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}","{'module': 'keras.optimizers', 'class_name': 'Adam', 'config': {'name': 'adam', 'learning_rate': 0.0010000000474974513, 'weight_decay': None, 'clipnorm': None, 'global_clipnorm': None, 'clipvalue': None, 'use_ema': False, 'ema_momentum': 0.99, 'ema_overwrite_frequency': None, 'loss_scale_factor': None, 'gradient_accumulation_steps': None, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}, 'registered_name': None}",equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,ten_ordered_train_id_hashes,"['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']","['84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694', '266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a', '3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712', 'f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46', 'bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea', '07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e', '8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2', 'a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854', 'f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f', '6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479']",equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,probe_epochs,E1-E10,E0-E10,different
+E04-01/D8-relu,E03-02/D8,E03-02/D8,probe_fields,parameter gradients and ReLU zeros,"z/h moments, dz/dh and parameter gradients, ReLU zeros",different
+E04-01/D8-relu,E03-02/D8,E03-02/D8,validation_storage,batch aggregates,batch aggregates plus per-sample outputs and logits,different
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_seed,42,42,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_hidden,"[128, 128, 128, 128, 128, 128, 128, 128]","[128, 128, 128, 128, 128, 128, 128, 128]",equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_optimizer,Adam,Adam,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_hidden_activation,relu,relu,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_output_activation,softmax,softmax,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_probe_seed,20261207,20261207,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_probe_size,256,256,equal
+E04-01/D8-relu,E03-02/D8,E03-02/D8,protocol_validation_batch_size,512,512,equal
