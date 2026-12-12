@@ -21,7 +21,7 @@
 | [E01 与 E02-GN01](experiments/README.md#回到-mlp-的基础实验) | E01 已做自主与标准对照。GN01 已有本人推演、测量和初步分析 | 回看累计噪声的均方根与学习率、批大小的关系，辨别哪些近似能用于训练过程 |
 | [12 月 7 日 E02/E03](practice/mnist-mlp-keras/e02-e03-review/README.md) | 本人运行 Track A，49 个标签对应 37 次训练。已读 AI 辅助整理的报告 | 自主复算、读图、解释。选择性 Track B 复验尚未开展 |
 | [12 月 12 日 E03-04/E04-01](experiments/mnist-mlp-keras/structure-activation/README.md) | 本地 Codex 完成 25 次单种子训练与核验，含 4 次同种子重跑 | 与上一批合读。近似等参数对照能回答什么？逐层信号能排除哪些解释？ |
-| [Transformer 专题](learning/transformer/README.md) | 据本人复盘，12 月 10 日已完成讲解。[Mini Lab](experiments/transformer/OVERVIEW.md) 保留为工程证据 | 留下从翻译任务本身引出机制的讲法。若重访，可挑一句话从头解释，个人推导与论文证据仍按[原日志](learning/transformer/learning-log.md)核对 |
+| [Transformer 专题](learning/transformer/README.md) | 12 月 10 日完成大组会讲解，12 月 12 日审定[书面报告（PDF、Word 及周报取材页码）](learning/transformer/report-2026-12-10/written-report/README.md)。[Mini Lab](experiments/transformer/OVERVIEW.md) 保留为工程证据 | 留下从翻译任务本身引出机制的讲法。若重访，可挑一句话从头解释，个人推导与论文证据仍按[原日志](learning/transformer/learning-log.md)核对 |
 
 混淆矩阵、线性层等效折叠等练习仍在[个人实践页](practice/mnist-mlp-keras/README.md)。需要时再取用。光神经网络的广域调研与资料整理沿用文献工作空间，本仓库保留相应的方法问题，尚未据此启动新实验。
 

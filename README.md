@@ -19,6 +19,7 @@
 | 亲手改代码、复算、追溯当时怎么想的 | [自主实践](practice/README.md) · [MNIST 学习日志](practice/mnist-mlp-keras/learning-log.md) |
 | 找到支持或反驳一个解释的对照 | [按问题查实验与原始证据](experiments/README.md) |
 | 回到模型原理和论文 | [神经网络基础](learning/foundations/neural-network-basics.md) · [Transformer 专题](learning/transformer/README.md) |
+| 查阅 12 月 10 日 Transformer 大组会书面报告 | [《Transformer 的编码与解码》及周报取材页码](learning/transformer/report-2026-12-10/written-report/README.md) · [PDF](learning/transformer/report-2026-12-10/written-report/从一句话的翻译谈起_Transformer学术报告_周子靖.pdf) |
 | 与 AI 分工、恢复任务或提交结果 | [协作约定](AGENTS.md) |
 
 ### 常用实验材料
