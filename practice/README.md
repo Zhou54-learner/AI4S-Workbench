@@ -4,7 +4,7 @@
 
 ## 从这里开始
 
-- 当前任务：[MNIST 自主实践](mnist-mlp-keras/README.md)。
+- [最近的接续点](../STATUS.md) · [MNIST 自主实践](mnist-mlp-keras/README.md) · [按问题查两批实验的图和数据](../experiments/README.md#两本图册怎么一起读)
 - 随手练习：自行建立 `scratch/`，其内容不进入 Git。
 - 需要保存的学习代码放在对应主题目录；Python/NumPy 通用练习积累到有实际内容时再单独建立主题。
 

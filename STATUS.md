@@ -1,8 +1,36 @@
 # Current Status
 
-最后更新：2026-12-12
+更新于 2026-12-12　·　[长期路线](ROADMAP.md)　·　[实验索引](experiments/README.md)　·　[研究方法](learning/methods/README.md)
 
-> 本文件只反映**已经发生的事情**与**明确的下一步**。路线与方向见 [ROADMAP.md](ROADMAP.md)，实际实验结果以各实验目录记录为准。
+## 回到 AI 工作台时，从哪里继续
+
+**把 E02–E04 的两批实验放在一起，自主判断哪些差异可以归因于模型，哪些还需要别的对照。** 这是回到 MLP 时的建议起点，具体时间由本人安排。
+
+**先看一个问题。** 批大小从 128 增至 512，分别按固定 10 轮和固定 4,220 步训练，模型各更新了多少次、累计看了多少张次的样本？如果验证表现不同，能把差异都归因于批大小吗？
+
+1. 先用每遍 54,000 张、保留末批这两个条件估算。固定步数的实验可能停在一遍中途。暂时把性能曲线盖住。
+2. 打开[验证节点表](practice/mnist-mlp-keras/e02-e03-review/results/tables/validation_nodes_49.csv)，按 `label` 找出 E02-01、E02-02 中 B128 与 B512 的四行。用 `step` 和 `processed_samples` 核对推算，再用 `source_case` 和 `action` 检查是否复用同一次训练。最后看[第 2 页预算对照图](practice/mnist-mlp-keras/e02-e03-review/results/figures/02_budgets.png)。
+3. 写下自己的判断，再想想看到什么结果会推翻它。如果仍有疑问，下一次就从这里开始。[原来的推演与待复习问题](practice/mnist-mlp-keras/learning-log.md#大组会后自主学习接续本人明确要求)保留在学习日志里。
+
+想继续时，沿[双册联读索引](experiments/README.md#两本图册怎么一起读)从训练预算走到结构约束，再看同深度的激活与逐层信号。先找出具体分歧，再决定是否复验或研究优化器。
+
+## 目前有哪些证据
+
+| 工作 | 已发生的事 | 留给本人判断的部分 |
+| --- | --- | --- |
+| [E01 与 E02-GN01](experiments/README.md#回到-mlp-的基础实验) | E01 已做自主与标准对照。GN01 已有本人推演、测量和初步分析 | 回看累计噪声的均方根与学习率、批大小的关系，辨别哪些近似能用于训练过程 |
+| [12 月 7 日 E02/E03](practice/mnist-mlp-keras/e02-e03-review/README.md) | 本人运行 Track A，49 个标签对应 37 次训练。已读 AI 辅助整理的报告 | 自主复算、读图、解释。选择性 Track B 复验尚未开展 |
+| [12 月 12 日 E03-04/E04-01](experiments/mnist-mlp-keras/structure-activation/README.md) | 本地 Codex 完成 25 次单种子训练与核验，含 4 次同种子重跑 | 与上一批合读。近似等参数对照能回答什么？逐层信号能排除哪些解释？ |
+| [Transformer 专题](learning/transformer/README.md) | 据本人复盘，12 月 10 日已完成讲解。[Mini Lab](experiments/transformer/OVERVIEW.md) 保留为工程证据 | 留下从翻译任务本身引出机制的讲法。若重访，可挑一句话从头解释，个人推导与论文证据仍按[原日志](learning/transformer/learning-log.md)核对 |
+
+混淆矩阵、线性层等效折叠等练习仍在[个人实践页](practice/mnist-mlp-keras/README.md)。需要时再取用。光神经网络的广域调研与资料整理沿用文献工作空间，本仓库保留相应的方法问题，尚未据此启动新实验。
+
+## 以往记录
+
+下方沿用原文及原链接。每条中的“当前”“下一步”和“待运行”只表示记录当时的状态。后续接续以上方为准。
+
+<details>
+<summary>展开 2026 年 11 月至 12 月 12 日的阶段记录</summary>
 
 ## MNIST MLP 工程执行（2026-12-12）
 
@@ -113,3 +141,6 @@ E03-04、E04-01 本地 Codex 已执行，个人自主分析待开展。25 次单
 
 
 2026-12-10：正式故事漫画采用12页组织，C01/C03定稿、C02选定原图待PPT局部修正。[验收说明及原图校验清单](learning/transformer/report-2026-12-10/assets/figures/comics/README.md)已归档；现已补齐 C01–C12 全部 12 张原始 WebP，6 张定稿，6 张选定原图待 PPT 局部修订。
+
+
+</details>
