@@ -20,6 +20,10 @@
 - 12 月 7 日　[运行参数与改组位置](../practice/mnist-mlp-keras/e02-e03-track-a/README.md) · [实测来源](../practice/mnist-mlp-keras/e02-e03-review/README.md) · [标签对应关系](../practice/mnist-mlp-keras/e02-e03-review/results/tables/label_sources.csv) · [数值复核](../practice/mnist-mlp-keras/e02-e03-review/results/AUDIT.md)
 - 12 月 12 日　[配置与命令](mnist-mlp-keras/structure-activation/README.md) · [页码与数据](mnist-mlp-keras/structure-activation/results/README.md) · [重跑来源](mnist-mlp-keras/structure-activation/results/tables/rerun_sources.csv) · [核验记录](mnist-mlp-keras/structure-activation/results/verification.json)
 
+## E05：从梯度到参数更新
+
+同一训练批次中，梯度与更新前后的参数怎样一一对应？[四页图册](mnist-mlp-keras/optimizer-updates/results/atlas.pdf)第 1 页比较两段指定梯度历史，第 2–3 页对应 12 月 12 日第 11–13 页，区分[真实更新](mnist-mlp-keras/optimizer-updates/results/tables/updates.csv)与[固定探针](mnist-mlp-keras/optimizer-updates/results/tables/probe_gradients.csv)。第 4 页列三个训练种子的配对差值。种子 42 是同种子补测，不重复计数。[配置、原始证据与复核命令](mnist-mlp-keras/optimizer-updates/README.md)
+
 ## 回到 MLP 的基础实验
 
 | 问题 | 实验与证据 |

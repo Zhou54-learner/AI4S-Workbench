@@ -1,0 +1,514 @@
+{
+  "base_commit": "c97e7aa376fa5a2803aa836201064391560504c4",
+  "environment": {
+    "python": "3.12.16",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "cpu_count": 24,
+    "numpy": "2.3.5",
+    "keras": "3.15.1",
+    "tensorflow": "2.20.0",
+    "matplotlib": "3.10.8",
+    "backend": "tensorflow",
+    "float_policy": "float32",
+    "devices": [
+      {
+        "type": "CPU",
+        "name": "/physical_device:CPU:0",
+        "details": {}
+      }
+    ],
+    "flags": {
+      "TF_DETERMINISTIC_OPS": null,
+      "TF_ENABLE_ONEDNN_OPTS": null,
+      "CUDA_VISIBLE_DEVICES": null,
+      "TF_NUM_INTRAOP_THREADS": null,
+      "TF_NUM_INTEROP_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "PYTHONHASHSEED": null
+    },
+    "legacy_source_sha256": {
+      "config.py": "1b8767ec9f69bccec6e017bb743d57437f8828cb4dd80962e1d46e8b604369a7",
+      "records.py": "8d46fea789f1450e6485cb138a406b38edbd0fa05259dd26457a89457a078a2f",
+      "train.py": "a8314e58ae2abe9036ffc83ac24075cc897754ad27a374c468ba9e5468c3be48",
+      "run.py": "7d810b6c7f7d01bdb60bd30c30d399746bf96d7eab4fb693185c25246ccd1ab9",
+      "settings.py": "b9e91210d79a648ff7ffd4e01aca839daaafffa4b90ca836a70d23476a17daba"
+    },
+    "source_sha256": {
+      "protocol.py": "d43a56aa3d343c69f5c65b163062752d2265e1676f17494cd29e3b2815c60f5f",
+      "engine.py": "4d585168ac943f2db288e861e920eefd30a74d938702e216d3f6ae77a727fe31",
+      "run_matrix.py": "cd84fa0ca8ff822e0ebe499cd8c4b83e73cb0b36c5032d89a6767000766445b0",
+      "selfcheck.py": "97da56bd4c7fe84741bfef42d116160abd3ba7eadeaf579f096febebd3bc3b7a"
+    }
+  },
+  "source_sha256": {
+    "measure.py": "46d7baa302aecfdbade7efc04c5e5be92b637bcd1870a91a2b4dd062cf44b992",
+    "run_e05.py": "49c485c7cdd031b9da407f44834076a671882037aea2e793f65bea6e102f5d96",
+    "trajectories.py": "09d2a75a427dbb835138c7860fa916a819bed709f711b4e13e8d0627627dcc51"
+  },
+  "reference_sha256": {
+    "configuration.json": "1d6124b2f21b5208f61814e673dd25c1d3502640faffaaa552e322bfe66e82c5",
+    "tables/summary.csv": "17131392c4ae1436f0ff4c638d5103cd40ad4d2809fdae20ab639c747aa744cd",
+    "tables/history.csv": "2187adc8f5fdd61f6f4f6d5b7ec04fcf9e30758baf99e2738a1e035ab07b1ba9",
+    "tables/probe_states.csv": "a24cab5238d2c07100354bada28f1597b313db3174b77622880683abd1c48c90",
+    "tables/diagnostics_layers.csv": "8807673f6fa8558b04cdb2b8726046a44d0bef012864f5964dc36227342ba26d",
+    "tables/run_sources.csv": "7168ecc1235a4881ee6052abf0aff5cfa5026eacfe9fb86c6e07c65c312039cc"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "settings": {
+    "seed": 42,
+    "split_seed": 42,
+    "epochs": 10,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "validation_batch_size": 512,
+    "probe_seed": 20261207,
+    "probe_size": 256,
+    "shuffle": "NumPy default_rng(seed), one permutation per epoch",
+    "kernel": "GlorotUniform",
+    "bias": "zeros",
+    "optimizer": "Adam",
+    "output": "softmax",
+    "loss": "sparse_categorical_crossentropy",
+    "leaky_relu_negative_slope": 0.01,
+    "gelu_approximate": false,
+    "jit_compile": false
+  },
+  "data": {
+    "dataset": "MNIST",
+    "dataset_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+    "split_seed": 42,
+    "train_ids_sha256": "f481d4cdc41f439e8a213d1b5a174a8c4b2ba97bbef9b1ca60927e66a6aca1e5",
+    "validation_ids_sha256": "cd3f09c832ec3bd61d7900a172131dd150399c087eabc9e18907a186bce8ed67",
+    "train_n": 54000,
+    "validation_n": 6000
+  },
+  "probe_file_sha256": "f56d72f05aea1dd51f9122bd06e3ecf60f7e1cd45a97135cfa0ef03d25f0573e",
+  "orders": {
+    "42": [
+      "84a2d4da99538fc4512aa590ddf7d4d885b6be43672df1b995250130f2ef7694",
+      "266fdca5e8f2222dbd7581bdf893f508dd1f3f271e7d59cc4aca2ddc6b348f6a",
+      "3705bd744cb4cb4b489d7bad4bdb9f840c6c40650fc3be064e41ac1ac6c47712",
+      "f766de31270d97e376044a15f7505d87b97c16f3dbf2413762b587a2b47f1b46",
+      "bc1b9ca3de8029a472d70cfe1c3fd7fb9c3c4792714c546676f72fb71b3013ea",
+      "07f6ef3d86fe7128bb4776529b94ce2a4abd92121c6478784d278625274dfc2e",
+      "8d581abfe7587d30bf958f5ff3b81207327a9aeefc3d7959af175c2abe9521c2",
+      "a163a0e0a6427d1167d4bcc84a22c125aecee96449d2dd685ef9442dddf48854",
+      "f50cb05d799bdabce3ad0ccffe6a90af1e218bf828d65f50cd7afe74cc40f06f",
+      "6eed13709799cb3f1b314cd87b051789950aab475e1b93c3a708f95913110479"
+    ],
+    "43": [
+      "62cbc6a9b0462619b7979611db068afc9b4accff47ccb44aaf2da50912a0cb03",
+      "a053cb99274f910f3814ad06d571788bca0e44c123838c77b587805a5fc907c8",
+      "e8a95448a3a081504acd22a623ae020689a414900e9b55c2cc61ccc826e14f79",
+      "38dc37d4d251dcd8d0d2cd0d088449afee21a6f36184c012ac367cbe95b8c130",
+      "da485f4789a58f27f773db05f44a43e076a3c84310011b72c308bda5b6b00354",
+      "71adf836f85c17fae5b6860db9a216e37ff93b582960597603bc663507eaa147",
+      "c409e1dd2a01d5380138b9f865fc852704d7855aa31d44c5eca306e470d5d9da",
+      "c6bb70acaf73b77cf47e104e8094e1dc6d0f30333b4132e918e1838ca3a78ff9",
+      "af05ff79df8f06ee32ebd80a8206b5bfa72776897e1814bb9e8c765b76219ef4",
+      "dc23209fe12990239bb0123f648f14cdc899b456c1665ab9b7cbbec3c0ffed88"
+    ],
+    "44": [
+      "d18382af5ae50e4b10315405056054f61580ea3fdc8d693c5c22235148f709b2",
+      "b4b043aa337c95f6e6009eec6abd808c3d3349c0c731a8cd2363ca214156fe8f",
+      "880d617686545b4961ec30e807153c8187731b945d83297fb07f831426153578",
+      "b57a1c018a91c82c5241c751e5f082b39a8aa582ed477fbe29bc6e0073477236",
+      "63eeb9fd6dea58034da87e0ed100fcd57edd8787aae9a3b083f561d869825874",
+      "fe8bb7b6e8a31e49e0fee036f8eb925649356d555065cf61d080b7a3621fdd79",
+      "42b7f0601511e1c652e08681853005e5c0f67d82f60d6b092ea934fbabcaf445",
+      "bfb487f319373d1c8b2ea8facf0e706d7a4e98013d8233424732865a9af7ac03",
+      "5cfc34d4129b18049f0eaa01fc822b18695af818e097cda42526437758e6c97b",
+      "383f80d293ad57c8ef38755207f71641903f37fb915ad6500ac207307682b92f"
+    ]
+  },
+  "sample_steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    423,
+    845,
+    1267,
+    1689,
+    2111,
+    2533,
+    2955,
+    3377,
+    3799
+  ],
+  "cases": {
+    "D2-relu": {
+      "group": "E04-01",
+      "label": "D2-relu",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "relu",
+      "parameters": 118282
+    },
+    "D2-sigmoid": {
+      "group": "E04-01",
+      "label": "D2-sigmoid",
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "sigmoid",
+      "parameters": 118282
+    },
+    "D8-relu": {
+      "group": "E04-01",
+      "label": "D8-relu",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "relu",
+      "parameters": 217354
+    },
+    "D8-sigmoid": {
+      "group": "E04-01",
+      "label": "D8-sigmoid",
+      "hidden": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "activation": "sigmoid",
+      "parameters": 217354
+    }
+  },
+  "optimizer": {
+    "module": "keras.optimizers",
+    "class_name": "Adam",
+    "config": {
+      "name": "adam",
+      "learning_rate": 0.0010000000474974513,
+      "weight_decay": null,
+      "clipnorm": null,
+      "global_clipnorm": null,
+      "clipvalue": null,
+      "use_ema": false,
+      "ema_momentum": 0.99,
+      "ema_overwrite_frequency": null,
+      "loss_scale_factor": null,
+      "gradient_accumulation_steps": null,
+      "beta_1": 0.9,
+      "beta_2": 0.999,
+      "epsilon": 1e-07,
+      "amsgrad": false
+    },
+    "registered_name": null
+  },
+  "trajectory_initial": {
+    "sgd/A": {
+      "parameter": [
+        0.0,
+        0.0
+      ],
+      "dtype": "float32",
+      "optimizer": {
+        "module": "keras.optimizers",
+        "class_name": "SGD",
+        "config": {
+          "name": "sgd",
+          "learning_rate": 0.0010000000474974513,
+          "weight_decay": null,
+          "clipnorm": null,
+          "global_clipnorm": null,
+          "clipvalue": null,
+          "use_ema": false,
+          "ema_momentum": 0.99,
+          "ema_overwrite_frequency": null,
+          "loss_scale_factor": null,
+          "gradient_accumulation_steps": null,
+          "momentum": 0.0,
+          "nesterov": false
+        },
+        "registered_name": null
+      },
+      "variables": [
+        {
+          "name": "iteration",
+          "dtype": "int64",
+          "value": 0
+        },
+        {
+          "name": "learning_rate",
+          "dtype": "float32",
+          "value": 0.0010000000474974513
+        }
+      ]
+    },
+    "sgd/B": {
+      "parameter": [
+        0.0,
+        0.0
+      ],
+      "dtype": "float32",
+      "optimizer": {
+        "module": "keras.optimizers",
+        "class_name": "SGD",
+        "config": {
+          "name": "sgd_1",
+          "learning_rate": 0.0010000000474974513,
+          "weight_decay": null,
+          "clipnorm": null,
+          "global_clipnorm": null,
+          "clipvalue": null,
+          "use_ema": false,
+          "ema_momentum": 0.99,
+          "ema_overwrite_frequency": null,
+          "loss_scale_factor": null,
+          "gradient_accumulation_steps": null,
+          "momentum": 0.0,
+          "nesterov": false
+        },
+        "registered_name": null
+      },
+      "variables": [
+        {
+          "name": "iteration",
+          "dtype": "int64",
+          "value": 0
+        },
+        {
+          "name": "learning_rate",
+          "dtype": "float32",
+          "value": 0.0010000000474974513
+        }
+      ]
+    },
+    "momentum/A": {
+      "parameter": [
+        0.0,
+        0.0
+      ],
+      "dtype": "float32",
+      "optimizer": {
+        "module": "keras.optimizers",
+        "class_name": "SGD",
+        "config": {
+          "name": "sgd_2",
+          "learning_rate": 0.0010000000474974513,
+          "weight_decay": null,
+          "clipnorm": null,
+          "global_clipnorm": null,
+          "clipvalue": null,
+          "use_ema": false,
+          "ema_momentum": 0.99,
+          "ema_overwrite_frequency": null,
+          "loss_scale_factor": null,
+          "gradient_accumulation_steps": null,
+          "momentum": 0.9,
+          "nesterov": false
+        },
+        "registered_name": null
+      },
+      "variables": [
+        {
+          "name": "iteration",
+          "dtype": "int64",
+          "value": 0
+        },
+        {
+          "name": "learning_rate",
+          "dtype": "float32",
+          "value": 0.0010000000474974513
+        },
+        {
+          "name": "Variable_0_momentum",
+          "dtype": "float32",
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "momentum/B": {
+      "parameter": [
+        0.0,
+        0.0
+      ],
+      "dtype": "float32",
+      "optimizer": {
+        "module": "keras.optimizers",
+        "class_name": "SGD",
+        "config": {
+          "name": "sgd_3",
+          "learning_rate": 0.0010000000474974513,
+          "weight_decay": null,
+          "clipnorm": null,
+          "global_clipnorm": null,
+          "clipvalue": null,
+          "use_ema": false,
+          "ema_momentum": 0.99,
+          "ema_overwrite_frequency": null,
+          "loss_scale_factor": null,
+          "gradient_accumulation_steps": null,
+          "momentum": 0.9,
+          "nesterov": false
+        },
+        "registered_name": null
+      },
+      "variables": [
+        {
+          "name": "iteration",
+          "dtype": "int64",
+          "value": 0
+        },
+        {
+          "name": "learning_rate",
+          "dtype": "float32",
+          "value": 0.0010000000474974513
+        },
+        {
+          "name": "Variable_0_momentum",
+          "dtype": "float32",
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "adam/A": {
+      "parameter": [
+        0.0,
+        0.0
+      ],
+      "dtype": "float32",
+      "optimizer": {
+        "module": "keras.optimizers",
+        "class_name": "Adam",
+        "config": {
+          "name": "adam",
+          "learning_rate": 0.0010000000474974513,
+          "weight_decay": null,
+          "clipnorm": null,
+          "global_clipnorm": null,
+          "clipvalue": null,
+          "use_ema": false,
+          "ema_momentum": 0.99,
+          "ema_overwrite_frequency": null,
+          "loss_scale_factor": null,
+          "gradient_accumulation_steps": null,
+          "beta_1": 0.9,
+          "beta_2": 0.999,
+          "epsilon": 1e-07,
+          "amsgrad": false
+        },
+        "registered_name": null
+      },
+      "variables": [
+        {
+          "name": "iteration",
+          "dtype": "int64",
+          "value": 0
+        },
+        {
+          "name": "learning_rate",
+          "dtype": "float32",
+          "value": 0.0010000000474974513
+        },
+        {
+          "name": "Variable_0_momentum",
+          "dtype": "float32",
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Variable_0_velocity",
+          "dtype": "float32",
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "adam/B": {
+      "parameter": [
+        0.0,
+        0.0
+      ],
+      "dtype": "float32",
+      "optimizer": {
+        "module": "keras.optimizers",
+        "class_name": "Adam",
+        "config": {
+          "name": "adam",
+          "learning_rate": 0.0010000000474974513,
+          "weight_decay": null,
+          "clipnorm": null,
+          "global_clipnorm": null,
+          "clipvalue": null,
+          "use_ema": false,
+          "ema_momentum": 0.99,
+          "ema_overwrite_frequency": null,
+          "loss_scale_factor": null,
+          "gradient_accumulation_steps": null,
+          "beta_1": 0.9,
+          "beta_2": 0.999,
+          "epsilon": 1e-07,
+          "amsgrad": false
+        },
+        "registered_name": null
+      },
+      "variables": [
+        {
+          "name": "iteration",
+          "dtype": "int64",
+          "value": 0
+        },
+        {
+          "name": "learning_rate",
+          "dtype": "float32",
+          "value": 0.0010000000474974513
+        },
+        {
+          "name": "Variable_0_momentum",
+          "dtype": "float32",
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Variable_0_velocity",
+          "dtype": "float32",
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "settings_seed_override": "settings.seed is replaced by each seed in seeds; split_seed and probe_seed stay fixed"
+}

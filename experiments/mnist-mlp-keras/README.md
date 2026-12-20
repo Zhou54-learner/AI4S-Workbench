@@ -2,6 +2,8 @@
 
 本页保留第 1–5 步基线、E01 学习率和 E03-04/E04-01 补充实验入口。要比较 E02–E04，请从[两本图册与原始表](../README.md#两本图册怎么一起读)进入。个人学习接续见 [STATUS.md](../../STATUS.md)。
 
+[E05 从梯度到参数更新](optimizer-updates/README.md) · [四页图册](optimizer-updates/results/atlas.pdf)（指定梯度、真实训练批次与三个种子的配对复验）
+
 这是 AI4S Workbench 的第一个小型动手实践。初步目标是借助 Keras 和 MNIST 手写数字识别任务，亲自走通神经网络的基础机器学习流程。
 
 ## 任务边界

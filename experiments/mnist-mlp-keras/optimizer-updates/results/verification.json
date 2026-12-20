@@ -1,0 +1,219 @@
+{
+  "state": "passed",
+  "session": "e05_bwc8l054",
+  "session_seal_sha256": "886268cec62006a40490b0d17a410e0764c07b03a0e696a7fa28a91662b1cfd9",
+  "started_utc": "2026-12-20T12:18:17.581616+00:00",
+  "finished_utc": "2026-12-20T12:20:48.809371+00:00",
+  "counts": {
+    "per_sample_rows": 720000,
+    "zero_gradient_values": 0,
+    "positive_gradient_values_le_1e-12": 0,
+    "E05_diagnostic_rows": 660,
+    "probe_states": 132,
+    "E05_runs": 12,
+    "E05_validation_nodes": 120,
+    "E05_updates": 50640,
+    "processed_training_samples": 6480000,
+    "checkpoint_states": 36,
+    "trajectories": 6,
+    "prescribed_events": 48,
+    "sampled_steps": 204,
+    "sampled_layer_rows": 1224,
+    "sampled_tensors": 2448,
+    "zero_kernel_denominators": 0
+  },
+  "table_rows": {
+    "trajectories": 48,
+    "summary": 12,
+    "history": 120,
+    "e04_comparison": 40,
+    "sampled_steps": 204,
+    "updates": 1224,
+    "probe_gradients": 660,
+    "paired_validation": 120,
+    "paired_updates": 612
+  },
+  "failures": [],
+  "selfcheck": {
+    "state": "passed",
+    "synthetic_train": 17,
+    "validation": 9,
+    "batch_sizes": [
+      7,
+      7,
+      3
+    ],
+    "epochs": 2,
+    "measured_steps": [
+      1,
+      2,
+      4
+    ],
+    "control": "E04 engine.train_case without update logging",
+    "checks": {
+      "relu": {
+        "max_abs": {
+          "m": 0.0,
+          "v": 0.0,
+          "w": 0.0
+        },
+        "same_batches_history_probe_states_and_final_hashes": true
+      },
+      "sigmoid": {
+        "max_abs": {
+          "m": 0.0,
+          "v": 0.0,
+          "w": 0.0
+        },
+        "same_batches_history_probe_states_and_final_hashes": true
+      }
+    }
+  },
+  "trajectory_tolerance": {
+    "atol": 2e-09,
+    "rtol": 2e-06
+  },
+  "trajectory_replay": [
+    {
+      "rule": "sgd",
+      "history": "A",
+      "events": 8,
+      "max_abs": {
+        "before": 0.0,
+        "after": 0.0,
+        "delta": 0.0,
+        "displacement": 0.0,
+        "state": 0.0
+      },
+      "mismatches": []
+    },
+    {
+      "rule": "sgd",
+      "history": "B",
+      "events": 8,
+      "max_abs": {
+        "before": 0.0,
+        "after": 0.0,
+        "delta": 0.0,
+        "displacement": 0.0,
+        "state": 0.0
+      },
+      "mismatches": []
+    },
+    {
+      "rule": "momentum",
+      "history": "A",
+      "events": 8,
+      "max_abs": {
+        "before": 0.0,
+        "after": 0.0,
+        "delta": 0.0,
+        "displacement": 0.0,
+        "state": 0.0
+      },
+      "mismatches": []
+    },
+    {
+      "rule": "momentum",
+      "history": "B",
+      "events": 8,
+      "max_abs": {
+        "before": 0.0,
+        "after": 0.0,
+        "delta": 0.0,
+        "displacement": 0.0,
+        "state": 0.0
+      },
+      "mismatches": []
+    },
+    {
+      "rule": "adam",
+      "history": "A",
+      "events": 8,
+      "max_abs": {
+        "before": 0.0,
+        "after": 0.0,
+        "delta": 0.0,
+        "displacement": 0.0,
+        "state": 0.0
+      },
+      "mismatches": []
+    },
+    {
+      "rule": "adam",
+      "history": "B",
+      "events": 8,
+      "max_abs": {
+        "before": 0.0,
+        "after": 0.0,
+        "delta": 0.0,
+        "displacement": 0.0,
+        "state": 0.0
+      },
+      "mismatches": []
+    }
+  ],
+  "sampled_adam_out_of_tolerance": [],
+  "adam_first_moment_float32": {
+    "coordinates": 34234872,
+    "nonidentical": 395249,
+    "nonidentical_with_zero_gradient_and_subnormal_dm": 395249,
+    "nonidentical_if_subnormal_dm_zeroed": 0
+  },
+  "bounds": "See measure.check_adam: 8 eps on scaled moments; 2 ULP + 2e-6 times unrounded update for weights; add 1e-37 to each bound",
+  "errors": {
+    "per_sample_ce_max_abs": 1.049291041610445e-06,
+    "mean_saved_ce_vs_logged_max_abs": 3.4928322012461877e-08,
+    "probe_summary_max_abs": 8.673617379884035e-19,
+    "checkpoint_prediction_max_abs": 0.0,
+    "w": 0.0,
+    "m": 1.175493229783516e-38,
+    "v": 0.0,
+    "independent_backprop": {
+      "seed": 42,
+      "case": "D2-sigmoid",
+      "step": 5,
+      "numpy_loss": 2.2750472187888615,
+      "measured_loss": 2.2750473022460938,
+      "gradient_max_abs": {
+        "out_kernel_g": 9.781434454070315e-09,
+        "out_bias_g": 9.553971232201253e-09,
+        "L2_kernel_g": 1.9173941271516393e-09,
+        "L2_bias_g": 2.7805474710901334e-09,
+        "L1_kernel_g": 5.335475704911635e-10,
+        "L1_bias_g": 6.793883340020651e-10
+      },
+      "gradient_rtol": 2e-05,
+      "gradient_atol": 1e-07
+    }
+  },
+  "e04": {
+    "summary_matches": 4,
+    "environment_and_effective_optimizer_match": true,
+    "history_matches": 40,
+    "model_and_adam_state_matches": 44,
+    "probe_gradient_rows": 220,
+    "max_abs_validation_delta": {
+      "val_loss_delta": 0.0,
+      "val_accuracy_delta_pp": 0.0
+    },
+    "local_checks": {
+      "D2-relu": "sealed E04 model configuration, 4220 batches and all 10 validation arrays identical",
+      "D2-sigmoid": "sealed E04 model configuration, 4220 batches and all 10 validation arrays identical",
+      "D8-relu": "sealed E04 model configuration, 4220 batches and all 10 validation arrays identical",
+      "D8-sigmoid": "sealed E04 model configuration, 4220 batches and all 10 validation arrays identical"
+    }
+  },
+  "audited_sha256": {
+    "configuration.json": "65b8307f6ea7fe44b70edc762c95f66cfe87f19c26b6f617d5c53c68808c6b51",
+    "tables/e04_comparison.csv": "56aeb1df28fac3d89a4dff4966b8c1782ad3b7c62d58565fd2d86bafe5286daa",
+    "tables/history.csv": "378e801c298318d8b199bcb894089d655f4dda3fad7c129d0eb43fa1202aeead",
+    "tables/paired_updates.csv": "77f8dc651f1540c6fc3c8dafd523ac335518b246f0b311806dcb9fdc42b7f9ec",
+    "tables/paired_validation.csv": "cbf3e127a319342829e60279a94dc023532899fdb4f6986ef98baa865c988d56",
+    "tables/probe_gradients.csv": "16c098f0445e19fa7094d12982032bb2b2c9fa7ccc7d2a3ac5c1a5b481e21cf2",
+    "tables/sampled_steps.csv": "77a26c9834d8c6c783134b65efdd374e8c35bf5e0c9e29306c01fefa8be5f2fc",
+    "tables/summary.csv": "d9b866a85ed98b57565618e637c37bd982f96ea17bc44bdeac3bb1ac8e4b759c",
+    "tables/trajectories.csv": "d43836eecceccb04496252438cba317d28290f8aa210acd69e484d1aeb156e6b",
+    "tables/updates.csv": "ca99db936d66ca9474145d60b8a648014056454e4ad001c1e908273764b757a9"
+  }
+}

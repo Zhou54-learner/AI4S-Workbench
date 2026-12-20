@@ -24,7 +24,7 @@
 
 ### 常用实验材料
 
-- **MNIST MLP**　[基线与运行方法](experiments/mnist-mlp-keras/README.md) · [E02/E03 图册](practice/mnist-mlp-keras/e02-e03-review/results/track_a_atlas.pdf) · [E03-04/E04-01 图册](experiments/mnist-mlp-keras/structure-activation/results/atlas.pdf) · [两册对照读法](experiments/README.md#两本图册怎么一起读)
+- **MNIST MLP**　[基线与运行方法](experiments/mnist-mlp-keras/README.md) · [E02/E03 图册](practice/mnist-mlp-keras/e02-e03-review/results/track_a_atlas.pdf) · [E03-04/E04-01 图册](experiments/mnist-mlp-keras/structure-activation/results/atlas.pdf) · [两册对照读法](experiments/README.md#两本图册怎么一起读) · [E05 梯度与参数更新](experiments/mnist-mlp-keras/optimizer-updates/README.md)
 - **Mini Transformer Lab**　[运行入口](experiments/transformer/README.md) · [实验问题与原论文的关系](experiments/transformer/OVERVIEW.md) · [2026-12-10 汇报设计档案](learning/transformer/report-2026-12-10/README.md)
 
 ## 内容组织

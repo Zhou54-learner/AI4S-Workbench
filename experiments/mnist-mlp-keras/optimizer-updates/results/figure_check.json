@@ -1,0 +1,43 @@
+{
+  "pdf_sha256": "ecfddabdc04e7c438a2e5646010633d85d37f632c4e22295186d396bf782dc98",
+  "checks": [
+    {
+      "page": 1,
+      "matched_markers": 36,
+      "max_center_error_pt": 4.892218066743226e-05
+    },
+    {
+      "page": 2,
+      "matched_markers": 408,
+      "max_center_error_pt": 4.977705089004303e-05
+    },
+    {
+      "page": 3,
+      "matched_markers": 72,
+      "max_center_error_pt": 4.884179224973195e-05
+    },
+    {
+      "page": 4,
+      "matched_markers": 36,
+      "max_center_error_pt": 0.0003333333340833633
+    }
+  ],
+  "markers": 552,
+  "state": "passed",
+  "generator": "ReportLab 4.4.10",
+  "source_date": "UTC end of training session",
+  "renderer": "pdftoppm 26.11.0 -scale-to 1568",
+  "marker_check": "PDF marker centers and color classes vs. table values, tolerance 0.002 pt; legends excluded",
+  "pdf_check": "pypdf 6.21.4 and pdfplumber 0.11.9; four bookmarks, page bounds, text, raw vector coordinates",
+  "visual_review": "All four rendered pages inspected. No clipped text or colliding labels observed.",
+  "byte_identical_redraw": true,
+  "sha256": {
+    "plot_atlas.py": "864e601b523ea5c15d725cf0a56f3710c8f6f5335b166470526a9ad8d9efac89",
+    "verify.py": "9c1b7834381138f35a5ed1a08378367051c1f1da299320cf37ac0b441e641dda",
+    "results/verification.json": "bf88bf39d4358f48ad9b8ddea6bc4eb72d220cb672539f123c824d13dd7f9556",
+    "results/figures/atlas-1.png": "8c1d9af4436a255969d2830f519a19eb9996abe86c36b52f4ca4a3f3ad466648",
+    "results/figures/atlas-2.png": "6f65f0c83b5e3b0296912ae6239dcf248bb3e80afeb71753cb2de20c34fc2677",
+    "results/figures/atlas-3.png": "35b981218aae682c09687146a2eb67c6175e3ee8c4b4961fe5d95fd4505de06e",
+    "results/figures/atlas-4.png": "f23e4a08159d68029e5b3108b864e6460d58ff7fd5190ff025146ed0fb3271a6"
+  }
+}
