@@ -4,7 +4,7 @@
 
 ## AI 算法发展史专题
 
-已建立 [专题入口](learning/ai-history/README.md)，用于讨论范围和学习颗粒度。尚未开始调研或形成历史结论。
+已建立 [专题入口](learning/ai-history/README.md)。第一轮已搭出时间主线、跨阶段问题维度和节点卡片模板，正在试验这套结构是否能把 MLP 与 Transformer 放进同一张历史地图。尚未形成系统历史结论。
 
 ## 回到 AI 工作台时，从哪里继续
 
