@@ -1,6 +1,10 @@
 # Current Status
 
-更新于 2026-12-20　·　[长期路线](ROADMAP.md)　·　[实验索引](experiments/README.md)　·　[研究方法](learning/methods/README.md)
+更新于 2026-12-23　·　[长期路线](ROADMAP.md)　·　[实验索引](experiments/README.md)　·　[研究方法](learning/methods/README.md)
+
+## AI 算法发展史专题
+
+已建立 [专题入口](learning/ai-history/README.md)，用于讨论范围和学习颗粒度。尚未开始调研或形成历史结论。
 
 ## 回到 AI 工作台时，从哪里继续
 
