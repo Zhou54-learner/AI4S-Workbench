@@ -4,7 +4,9 @@
 
 ## AI 算法发展史专题
 
-已建立 [专题入口](learning/ai-history/README.md)。第一轮已搭出时间主线、跨阶段问题维度和节点卡片模板，正在试验这套结构是否能把 MLP 与 Transformer 放进同一张历史地图。尚未形成系统历史结论。
+从[第一篇试读](learning/ai-history/first-pass.md)或[全局时间线](learning/ai-history/timeline.md)进入。Codex 核对了五个节点和自动证明对照的[原文与图表](learning/ai-history/references.md)，按 1986 年论文图 1 复算了全部 64 个六位输入，未重训。个人阅读与判断待开展。
+
+接续时先看[多层感知机（MLP）的三种用途](learning/ai-history/lenses.md#试着比较同一种结构)。手写数字分类、早期翻译对齐和 Transformer 的逐位置加工，分别需要它输出什么？[专题入口](learning/ai-history/README.md)
 
 ## 回到 AI 工作台时，从哪里继续
 
